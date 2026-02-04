@@ -1,0 +1,534 @@
+2026-02-02 21:40:52  INFO      ======================================================================
+2026-02-02 21:40:52  INFO      ORTHOPEDIC CONFERENCE SCRAPER  –  starting
+2026-02-02 21:40:52  INFO      Conferences : ['OSET', 'AAOS', 'NASS', 'ISASS', 'SRS', 'AOSSM']
+2026-02-02 21:40:52  INFO      Year range  : 2018 – 2026
+2026-02-02 21:40:52  INFO      Output dir  : output/2026-02-02_21-40-52
+2026-02-02 21:40:52  INFO      Log file    : output/2026-02-02_21-40-52/logs/scraper.log
+2026-02-02 21:40:52  INFO      ======================================================================
+2026-02-02 21:40:52  INFO      
+2026-02-02 21:40:52  INFO      ── OSET  ·  2018 ──────────────────────
+2026-02-02 21:40:52  INFO        [1/3] Running web searches …
+2026-02-02 21:40:52  DEBUG         query: OSET 2018 brochure
+2026-02-02 21:40:52  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2018+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-250515915529764030907790778120783406814&ex=-1 202 Ratelimit
+2026-02-02 21:40:53  DEBUG         query: OSET 2018 program PDF
+2026-02-02 21:40:53  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2018+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-42775278047605670830068190265988700526&ex=-1 202 Ratelimit
+2026-02-02 21:40:54  DEBUG         query: OSET 2018 attendee list
+2026-02-02 21:40:54  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2018+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-293868360331412309727737473188901066920&ex=-1 202 Ratelimit
+2026-02-02 21:40:54  DEBUG         query: OSET 2018 faculty speakers PDF
+2026-02-02 21:40:55  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2018+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-96187326775471815447434421794644696261&ex=-1 202 Ratelimit
+2026-02-02 21:40:55  DEBUG         query: OSET 2018 presenter list
+2026-02-02 21:40:56  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2018+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-55345937330436719188835194973541753436&ex=-1 202 Ratelimit
+2026-02-02 21:40:56  DEBUG         query: OSET 2018 conference brochure filetype:pdf
+2026-02-02 21:40:57  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2018+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-122164719130103253139274867461178787767&ex=-1 202 Ratelimit
+2026-02-02 21:40:57  DEBUG         query: orthopedic spine conference 2018 brochure PDF OSET
+2026-02-02 21:40:58  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2018+brochure+PDF+OSET&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-184116551706055547894663100986028611744&ex=-1 202 Ratelimit
+2026-02-02 21:40:58  DEBUG         query: Orthopaedic Summit East 2018 brochure
+2026-02-02 21:40:58  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2018+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-158075200760623467594196955357905949848&ex=-1 202 Ratelimit
+2026-02-02 21:40:59  DEBUG         query: Orthopaedic Summit East 2018 program PDF
+2026-02-02 21:40:59  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2018+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-208240415965849861248696419118001899777&ex=-1 202 Ratelimit
+2026-02-02 21:41:00  DEBUG         query: Orthopaedic Summit East 2018 attendee list
+2026-02-02 21:41:00  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2018+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-240055693534632398708455196243530189349&ex=-1 301 Ratelimit
+2026-02-02 21:41:00  DEBUG         query: Orthopaedic Summit East 2018 faculty speakers PDF
+2026-02-02 21:41:01  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2018+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-58739867452141292212769734699974793000&ex=-1 301 Ratelimit
+2026-02-02 21:41:01  DEBUG         query: Orthopaedic Summit East 2018 presenter list
+2026-02-02 21:41:02  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2018+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-3748451809615660012548628650268061365&ex=-1 202 Ratelimit
+2026-02-02 21:41:02  DEBUG         query: Orthopaedic Summit East 2018 conference brochure filetype:pdf
+2026-02-02 21:41:03  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2018+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-110143074536937386630067472972706773703&ex=-1 202 Ratelimit
+2026-02-02 21:41:03  DEBUG         query: orthopedic spine conference 2018 brochure PDF Orthopaedic Summit East
+2026-02-02 21:41:04  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2018+brochure+PDF+Orthopaedic+Summit+East&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-33603315138726240836626401262939379395&ex=-1 202 Ratelimit
+2026-02-02 21:41:04  DEBUG         query: OSET conference 2018 brochure
+2026-02-02 21:41:04  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2018+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-272606378540177508277140142698075056660&ex=-1 202 Ratelimit
+2026-02-02 21:41:05  DEBUG         query: OSET conference 2018 program PDF
+2026-02-02 21:41:05  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2018+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-295036030100070310288025462804232892307&ex=-1 202 Ratelimit
+2026-02-02 21:41:06  DEBUG         query: OSET conference 2018 attendee list
+2026-02-02 21:41:06  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2018+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-182710305116671279835754550787680814376&ex=-1 202 Ratelimit
+2026-02-02 21:41:06  DEBUG         query: OSET conference 2018 faculty speakers PDF
+2026-02-02 21:41:07  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2018+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-317723821068302073227282745190401967455&ex=-1 202 Ratelimit
+2026-02-02 21:41:07  DEBUG         query: OSET conference 2018 presenter list
+2026-02-02 21:41:08  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2018+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-333208419519752507348110962772994421288&ex=-1 202 Ratelimit
+2026-02-02 21:41:08  DEBUG         query: OSET conference 2018 conference brochure filetype:pdf
+2026-02-02 21:41:09  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2018+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-154332544162610839996856424331314125408&ex=-1 202 Ratelimit
+2026-02-02 21:41:09  DEBUG         query: orthopedic spine conference 2018 brochure PDF OSET conference
+2026-02-02 21:41:10  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2018+brochure+PDF+OSET+conference&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-20460773611581013671173638723445391846&ex=-1 301 Ratelimit
+2026-02-02 21:41:10  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 21:41:10  INFO            → 0 PDF(s) from web search
+2026-02-02 21:41:10  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 21:41:25  DEBUG         [Wayback] oset.org 2018 error: HTTPConnectionPool(host='web.archive.org', port=80): Read timed out. (read timeout=15)
+2026-02-02 21:41:25  DEBUG         [Wayback] oset.org/2018 → 0 PDFs
+2026-02-02 21:41:25  INFO            → 0 PDF(s) from Wayback
+2026-02-02 21:41:25  INFO        [3/3] Crawling live conference sites …
+2026-02-02 21:41:26  INFO            → 0 PDF(s) from site crawl
+2026-02-02 21:41:26  WARNING     ✗ OSET 2018 – no PDFs found across any strategy
+2026-02-02 21:41:26  INFO      
+2026-02-02 21:41:26  INFO      ── OSET  ·  2019 ──────────────────────
+2026-02-02 21:41:26  INFO        [1/3] Running web searches …
+2026-02-02 21:41:26  DEBUG         query: OSET 2019 brochure
+2026-02-02 21:41:27  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2019+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-252068038257432742716035857544870735764&ex=-1 202 Ratelimit
+2026-02-02 21:41:27  DEBUG         query: OSET 2019 program PDF
+2026-02-02 21:41:28  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2019+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-274287931185990776785361155915500044698&ex=-1 202 Ratelimit
+2026-02-02 21:41:28  DEBUG         query: OSET 2019 attendee list
+2026-02-02 21:41:29  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2019+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-28003372367818245716440200087471659631&ex=-1 202 Ratelimit
+2026-02-02 21:41:29  DEBUG         query: OSET 2019 faculty speakers PDF
+2026-02-02 21:41:30  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2019+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-312791968147737660028664500796767802260&ex=-1 202 Ratelimit
+2026-02-02 21:41:30  DEBUG         query: OSET 2019 presenter list
+2026-02-02 21:41:31  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2019+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-20475555886036399387458891013086568031&ex=-1 202 Ratelimit
+2026-02-02 21:41:31  DEBUG         query: OSET 2019 conference brochure filetype:pdf
+2026-02-02 21:41:32  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2019+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-52788645804146297407715984010509467480&ex=-1 202 Ratelimit
+2026-02-02 21:41:32  DEBUG         query: orthopedic spine conference 2019 brochure PDF OSET
+2026-02-02 21:41:33  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2019+brochure+PDF+OSET&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-90245939490903621521771391216634448541&ex=-1 202 Ratelimit
+2026-02-02 21:41:33  DEBUG         query: Orthopaedic Summit East 2019 brochure
+2026-02-02 21:41:33  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2019+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-261036246939509789258936784909909338451&ex=-1 202 Ratelimit
+2026-02-02 21:41:34  DEBUG         query: Orthopaedic Summit East 2019 program PDF
+2026-02-02 21:41:34  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2019+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-233990616356011671104557927138081054602&ex=-1 202 Ratelimit
+2026-02-02 21:41:35  DEBUG         query: Orthopaedic Summit East 2019 attendee list
+2026-02-02 21:41:35  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2019+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-258608089753424963142681541782091417539&ex=-1 202 Ratelimit
+2026-02-02 21:41:36  DEBUG         query: Orthopaedic Summit East 2019 faculty speakers PDF
+2026-02-02 21:41:36  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2019+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-200024748534906796358500492236984398500&ex=-1 202 Ratelimit
+2026-02-02 21:41:37  DEBUG         query: Orthopaedic Summit East 2019 presenter list
+2026-02-02 21:41:37  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2019+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-306188878872824365973126657245386289767&ex=-1 202 Ratelimit
+2026-02-02 21:41:37  DEBUG         query: Orthopaedic Summit East 2019 conference brochure filetype:pdf
+2026-02-02 21:41:38  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2019+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-158250707811972803631284411579263365663&ex=-1 202 Ratelimit
+2026-02-02 21:41:39  DEBUG         query: orthopedic spine conference 2019 brochure PDF Orthopaedic Summit East
+2026-02-02 21:41:39  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2019+brochure+PDF+Orthopaedic+Summit+East&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-146317743927872827778909711185509836531&ex=-1 202 Ratelimit
+2026-02-02 21:41:40  DEBUG         query: OSET conference 2019 brochure
+2026-02-02 21:41:40  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2019+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-180338186416052362361368738872541460254&ex=-1 202 Ratelimit
+2026-02-02 21:41:41  DEBUG         query: OSET conference 2019 program PDF
+2026-02-02 21:41:41  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2019+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-26867623366246158872265931626659504201&ex=-1 202 Ratelimit
+2026-02-02 21:41:42  DEBUG         query: OSET conference 2019 attendee list
+2026-02-02 21:41:42  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2019+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-79310830962280075824726899227663841442&ex=-1 301 Ratelimit
+2026-02-02 21:41:42  DEBUG         query: OSET conference 2019 faculty speakers PDF
+2026-02-02 21:41:43  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2019+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-123258218325033864292532749253615610758&ex=-1 202 Ratelimit
+2026-02-02 21:41:43  DEBUG         query: OSET conference 2019 presenter list
+2026-02-02 21:41:44  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2019+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-158241999906406272596726021684294110476&ex=-1 202 Ratelimit
+2026-02-02 21:41:44  DEBUG         query: OSET conference 2019 conference brochure filetype:pdf
+2026-02-02 21:41:45  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2019+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-131378009721377949618130423966511033781&ex=-1 202 Ratelimit
+2026-02-02 21:41:45  DEBUG         query: orthopedic spine conference 2019 brochure PDF OSET conference
+2026-02-02 21:41:46  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2019+brochure+PDF+OSET+conference&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-208344006575274215783662168383860648038&ex=-1 202 Ratelimit
+2026-02-02 21:41:46  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 21:41:46  INFO            → 0 PDF(s) from web search
+2026-02-02 21:41:46  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 21:41:47  DEBUG         [Wayback] oset.org/2019 → 0 PDFs
+2026-02-02 21:41:47  INFO            → 0 PDF(s) from Wayback
+2026-02-02 21:41:47  INFO        [3/3] Crawling live conference sites …
+2026-02-02 21:41:48  INFO            → 0 PDF(s) from site crawl
+2026-02-02 21:41:48  WARNING     ✗ OSET 2019 – no PDFs found across any strategy
+2026-02-02 21:41:48  INFO      
+2026-02-02 21:41:48  INFO      ── OSET  ·  2020 ──────────────────────
+2026-02-02 21:41:48  INFO        [1/3] Running web searches …
+2026-02-02 21:41:48  DEBUG         query: OSET 2020 brochure
+2026-02-02 21:41:48  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2020+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-92616381294993893654693662845006456861&ex=-1 202 Ratelimit
+2026-02-02 21:41:49  DEBUG         query: OSET 2020 program PDF
+2026-02-02 21:41:49  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2020+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-201919276126529101725284777439799407231&ex=-1 202 Ratelimit
+2026-02-02 21:41:49  DEBUG         query: OSET 2020 attendee list
+2026-02-02 21:41:50  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2020+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-308020851931619324429924408095745409750&ex=-1 202 Ratelimit
+2026-02-02 21:41:50  DEBUG         query: OSET 2020 faculty speakers PDF
+2026-02-02 21:41:51  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2020+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-321207195703430785247932625796466682461&ex=-1 202 Ratelimit
+2026-02-02 21:41:51  DEBUG         query: OSET 2020 presenter list
+2026-02-02 21:41:51  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2020+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-123802821553536316786479607329273982956&ex=-1 202 Ratelimit
+2026-02-02 21:41:52  DEBUG         query: OSET 2020 conference brochure filetype:pdf
+2026-02-02 21:41:52  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2020+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-75682847544251298225595846276809599331&ex=-1 301 Ratelimit
+2026-02-02 21:41:53  DEBUG         query: orthopedic spine conference 2020 brochure PDF OSET
+2026-02-02 21:41:53  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2020+brochure+PDF+OSET&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-156266128672829470415798642717640913459&ex=-1 202 Ratelimit
+2026-02-02 21:41:54  DEBUG         query: Orthopaedic Summit East 2020 brochure
+2026-02-02 21:41:54  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2020+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-104009456984525416913907785365129443766&ex=-1 202 Ratelimit
+2026-02-02 21:41:54  DEBUG         query: Orthopaedic Summit East 2020 program PDF
+2026-02-02 21:41:55  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2020+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-271098950552559478144136628689367625085&ex=-1 202 Ratelimit
+2026-02-02 21:41:55  DEBUG         query: Orthopaedic Summit East 2020 attendee list
+2026-02-02 21:41:56  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2020+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-23982793831721544845108725626803319777&ex=-1 202 Ratelimit
+2026-02-02 21:41:56  DEBUG         query: Orthopaedic Summit East 2020 faculty speakers PDF
+2026-02-02 21:41:57  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2020+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-185669545782894502185787691037868702525&ex=-1 202 Ratelimit
+2026-02-02 21:41:57  DEBUG         query: Orthopaedic Summit East 2020 presenter list
+2026-02-02 21:41:58  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2020+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-10228142224210977705099576895577472792&ex=-1 202 Ratelimit
+2026-02-02 21:41:58  DEBUG         query: Orthopaedic Summit East 2020 conference brochure filetype:pdf
+2026-02-02 21:41:59  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2020+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-243637589343282992563809381095699662409&ex=-1 202 Ratelimit
+2026-02-02 21:41:59  DEBUG         query: orthopedic spine conference 2020 brochure PDF Orthopaedic Summit East
+2026-02-02 21:42:00  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2020+brochure+PDF+Orthopaedic+Summit+East&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-95529276452638184755318808130333502221&ex=-1 202 Ratelimit
+2026-02-02 21:42:01  DEBUG         query: OSET conference 2020 brochure
+2026-02-02 21:42:01  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2020+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-70960748723641148087412903968901159049&ex=-1 202 Ratelimit
+2026-02-02 21:42:02  DEBUG         query: OSET conference 2020 program PDF
+2026-02-02 21:42:02  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2020+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-163196043757208378259140726268861110201&ex=-1 202 Ratelimit
+2026-02-02 21:42:03  DEBUG         query: OSET conference 2020 attendee list
+2026-02-02 21:42:03  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2020+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-322339062126011619611707309131948086193&ex=-1 202 Ratelimit
+2026-02-02 21:42:04  DEBUG         query: OSET conference 2020 faculty speakers PDF
+2026-02-02 21:42:04  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2020+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-115345569881459421997490906594511421165&ex=-1 202 Ratelimit
+2026-02-02 21:42:04  DEBUG         query: OSET conference 2020 presenter list
+2026-02-02 21:42:05  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2020+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-66107159057829026039294024251048194345&ex=-1 202 Ratelimit
+2026-02-02 21:42:05  DEBUG         query: OSET conference 2020 conference brochure filetype:pdf
+2026-02-02 21:42:06  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2020+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-130943376763560085537590153556682654832&ex=-1 202 Ratelimit
+2026-02-02 21:42:06  DEBUG         query: orthopedic spine conference 2020 brochure PDF OSET conference
+2026-02-02 21:42:07  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2020+brochure+PDF+OSET+conference&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-295501374656847750914135250052727057342&ex=-1 202 Ratelimit
+2026-02-02 21:42:07  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 21:42:07  INFO            → 0 PDF(s) from web search
+2026-02-02 21:42:07  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 21:42:09  DEBUG         [Wayback] oset.org/2020 → 0 PDFs
+2026-02-02 21:42:09  INFO            → 0 PDF(s) from Wayback
+2026-02-02 21:42:09  INFO        [3/3] Crawling live conference sites …
+2026-02-02 21:42:10  INFO            → 0 PDF(s) from site crawl
+2026-02-02 21:42:10  WARNING     ✗ OSET 2020 – no PDFs found across any strategy
+2026-02-02 21:42:10  INFO      
+2026-02-02 21:42:10  INFO      ── OSET  ·  2021 ──────────────────────
+2026-02-02 21:42:10  INFO        [1/3] Running web searches …
+2026-02-02 21:42:10  DEBUG         query: OSET 2021 brochure
+2026-02-02 21:42:10  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2021+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-61027058950814788479682304374163761001&ex=-1 202 Ratelimit
+2026-02-02 21:42:10  DEBUG         query: OSET 2021 program PDF
+2026-02-02 21:42:11  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2021+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-330593781803530642120641608014606973285&ex=-1 202 Ratelimit
+2026-02-02 21:42:11  DEBUG         query: OSET 2021 attendee list
+2026-02-02 21:42:12  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2021+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-110450632195973961211522321354024117723&ex=-1 202 Ratelimit
+2026-02-02 21:42:12  DEBUG         query: OSET 2021 faculty speakers PDF
+2026-02-02 21:42:13  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2021+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-155145530978208693549499031028623281657&ex=-1 202 Ratelimit
+2026-02-02 21:42:13  DEBUG         query: OSET 2021 presenter list
+2026-02-02 21:42:13  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2021+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-324242819803557758430165615156868369118&ex=-1 202 Ratelimit
+2026-02-02 21:42:14  DEBUG         query: OSET 2021 conference brochure filetype:pdf
+2026-02-02 21:42:14  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2021+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-100142563585212046478278209745540883076&ex=-1 202 Ratelimit
+2026-02-02 21:42:15  DEBUG         query: orthopedic spine conference 2021 brochure PDF OSET
+2026-02-02 21:42:15  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2021+brochure+PDF+OSET&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-173773860355068052974928956636600866744&ex=-1 202 Ratelimit
+2026-02-02 21:42:15  DEBUG         query: Orthopaedic Summit East 2021 brochure
+2026-02-02 21:42:16  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2021+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-193102556732193004881950237257496730163&ex=-1 202 Ratelimit
+2026-02-02 21:42:16  DEBUG         query: Orthopaedic Summit East 2021 program PDF
+2026-02-02 21:42:17  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2021+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-337442889712678044764282786941730977299&ex=-1 202 Ratelimit
+2026-02-02 21:42:17  DEBUG         query: Orthopaedic Summit East 2021 attendee list
+2026-02-02 21:42:18  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2021+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-8353281746048485039717710740790123878&ex=-1 202 Ratelimit
+2026-02-02 21:42:18  DEBUG         query: Orthopaedic Summit East 2021 faculty speakers PDF
+2026-02-02 21:42:20  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2021+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-158701661411668009453021772574180592201&ex=-1 202 Ratelimit
+2026-02-02 21:42:20  DEBUG         query: Orthopaedic Summit East 2021 presenter list
+2026-02-02 21:42:21  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2021+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-186471960595773470967150707825177395100&ex=-1 202 Ratelimit
+2026-02-02 21:42:21  DEBUG         query: Orthopaedic Summit East 2021 conference brochure filetype:pdf
+2026-02-02 21:42:21  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2021+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-110773529634583331829723654102213845867&ex=-1 202 Ratelimit
+2026-02-02 21:42:22  DEBUG         query: orthopedic spine conference 2021 brochure PDF Orthopaedic Summit East
+2026-02-02 21:42:22  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2021+brochure+PDF+Orthopaedic+Summit+East&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-8705175875617309332432532924880215650&ex=-1 301 Ratelimit
+2026-02-02 21:42:22  DEBUG         query: OSET conference 2021 brochure
+2026-02-02 21:42:23  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2021+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-79562108688699179781004077112357344840&ex=-1 202 Ratelimit
+2026-02-02 21:42:23  DEBUG         query: OSET conference 2021 program PDF
+2026-02-02 21:42:24  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2021+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-208980229332095298045824559863637981219&ex=-1 202 Ratelimit
+2026-02-02 21:42:24  DEBUG         query: OSET conference 2021 attendee list
+2026-02-02 21:42:25  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2021+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-227630912330993202812068963738946253592&ex=-1 202 Ratelimit
+2026-02-02 21:42:25  DEBUG         query: OSET conference 2021 faculty speakers PDF
+2026-02-02 21:42:26  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2021+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-27149860124844400460724245052363487972&ex=-1 202 Ratelimit
+2026-02-02 21:42:26  DEBUG         query: OSET conference 2021 presenter list
+2026-02-02 21:42:26  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2021+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-111765567050568831474591343564787956799&ex=-1 202 Ratelimit
+2026-02-02 21:42:27  DEBUG         query: OSET conference 2021 conference brochure filetype:pdf
+2026-02-02 21:42:28  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2021+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-76875393542961353733792216349623324466&ex=-1 202 Ratelimit
+2026-02-02 21:42:28  DEBUG         query: orthopedic spine conference 2021 brochure PDF OSET conference
+2026-02-02 21:42:28  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2021+brochure+PDF+OSET+conference&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-264100679792556673017930726331440890317&ex=-1 202 Ratelimit
+2026-02-02 21:42:29  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 21:42:29  INFO            → 0 PDF(s) from web search
+2026-02-02 21:42:29  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 21:42:29  DEBUG         [Wayback] oset.org/2021 → 1 PDFs
+2026-02-02 21:42:29  INFO            → 1 PDF(s) from Wayback
+2026-02-02 21:42:29  INFO        [3/3] Crawling live conference sites …
+2026-02-02 21:42:30  INFO            → 0 PDF(s) from site crawl
+2026-02-02 21:42:30  INFO        ✓ OSET 2021 – 1 unique PDF(s) total
+2026-02-02 21:42:30  DEBUG         downloading: http://www.oset.org/Home_files/OSETBrochureUpdated2015.pdf
+2026-02-02 21:42:30  DEBUG         [PDF] extract error for http://www.oset.org/Home_files/OSETBrochureUpdated2015.pdf: EOF marker not found
+2026-02-02 21:42:30  INFO        → PDFs downloaded but no physician names matched
+2026-02-02 21:42:30  INFO        Looking up NPIs …
+2026-02-02 21:42:30  INFO      
+2026-02-02 21:42:30  INFO      ── OSET  ·  2022 ──────────────────────
+2026-02-02 21:42:30  INFO        [1/3] Running web searches …
+2026-02-02 21:42:30  DEBUG         query: OSET 2022 brochure
+2026-02-02 21:42:31  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2022+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-190028263101035188777985685060486797321&ex=-1 202 Ratelimit
+2026-02-02 21:42:31  DEBUG         query: OSET 2022 program PDF
+2026-02-02 21:42:32  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2022+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-191604930240751671086879718122742034432&ex=-1 202 Ratelimit
+2026-02-02 21:42:32  DEBUG         query: OSET 2022 attendee list
+2026-02-02 21:42:33  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2022+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-123448113811629353140198670177196588607&ex=-1 202 Ratelimit
+2026-02-02 21:42:33  DEBUG         query: OSET 2022 faculty speakers PDF
+2026-02-02 21:42:34  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2022+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-314332205944932853570731472361177808154&ex=-1 202 Ratelimit
+2026-02-02 21:42:34  DEBUG         query: OSET 2022 presenter list
+2026-02-02 21:42:35  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2022+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-320315823055896273546364693181407514829&ex=-1 202 Ratelimit
+2026-02-02 21:42:35  DEBUG         query: OSET 2022 conference brochure filetype:pdf
+2026-02-02 21:42:36  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2022+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-334454375685182035125170596771649287731&ex=-1 202 Ratelimit
+2026-02-02 21:42:36  DEBUG         query: orthopedic spine conference 2022 brochure PDF OSET
+2026-02-02 21:42:37  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2022+brochure+PDF+OSET&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-178744885536943896929076329419093132728&ex=-1 202 Ratelimit
+2026-02-02 21:42:37  DEBUG         query: Orthopaedic Summit East 2022 brochure
+2026-02-02 21:42:38  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2022+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-31064376533339231212275965867538701484&ex=-1 202 Ratelimit
+2026-02-02 21:42:38  DEBUG         query: Orthopaedic Summit East 2022 program PDF
+2026-02-02 21:42:39  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2022+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-138874310665880756728186331718011688425&ex=-1 202 Ratelimit
+2026-02-02 21:42:39  DEBUG         query: Orthopaedic Summit East 2022 attendee list
+2026-02-02 21:42:39  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2022+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-2505603252743958875044048276334894241&ex=-1 202 Ratelimit
+2026-02-02 21:42:40  DEBUG         query: Orthopaedic Summit East 2022 faculty speakers PDF
+2026-02-02 21:42:40  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2022+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-75754398164582369836470356161964913764&ex=-1 202 Ratelimit
+2026-02-02 21:42:40  DEBUG         query: Orthopaedic Summit East 2022 presenter list
+2026-02-02 21:42:41  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2022+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-266685891503779825201638500203251691038&ex=-1 301 Ratelimit
+2026-02-02 21:42:41  DEBUG         query: Orthopaedic Summit East 2022 conference brochure filetype:pdf
+2026-02-02 21:42:42  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2022+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-315674420705699961653288312196607154834&ex=-1 301 Ratelimit
+2026-02-02 21:42:42  DEBUG         query: orthopedic spine conference 2022 brochure PDF Orthopaedic Summit East
+2026-02-02 21:42:43  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2022+brochure+PDF+Orthopaedic+Summit+East&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-301503831746564304887268867291914256291&ex=-1 202 Ratelimit
+2026-02-02 21:42:43  DEBUG         query: OSET conference 2022 brochure
+2026-02-02 21:42:44  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2022+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-33304034501393960833499921600648109472&ex=-1 202 Ratelimit
+2026-02-02 21:42:44  DEBUG         query: OSET conference 2022 program PDF
+2026-02-02 21:42:45  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2022+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-5830825430369531350437725201330255907&ex=-1 202 Ratelimit
+2026-02-02 21:42:45  DEBUG         query: OSET conference 2022 attendee list
+2026-02-02 21:42:45  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2022+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-120607975716312339904427938764178721142&ex=-1 202 Ratelimit
+2026-02-02 21:42:46  DEBUG         query: OSET conference 2022 faculty speakers PDF
+2026-02-02 21:42:47  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2022+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-283741366749076402625123769420405976104&ex=-1 202 Ratelimit
+2026-02-02 21:42:48  DEBUG         query: OSET conference 2022 presenter list
+2026-02-02 21:42:48  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2022+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-317453733712846220599936104895082125984&ex=-1 202 Ratelimit
+2026-02-02 21:42:49  DEBUG         query: OSET conference 2022 conference brochure filetype:pdf
+2026-02-02 21:42:49  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2022+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-329348539143319646807499720494476688611&ex=-1 202 Ratelimit
+2026-02-02 21:42:49  DEBUG         query: orthopedic spine conference 2022 brochure PDF OSET conference
+2026-02-02 21:42:50  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2022+brochure+PDF+OSET+conference&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-111504081756635143557727313648395667829&ex=-1 202 Ratelimit
+2026-02-02 21:42:50  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 21:42:50  INFO            → 0 PDF(s) from web search
+2026-02-02 21:42:50  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 21:42:51  DEBUG         [Wayback] oset.org/2022 → 4 PDFs
+2026-02-02 21:42:51  INFO            → 4 PDF(s) from Wayback
+2026-02-02 21:42:51  INFO        [3/3] Crawling live conference sites …
+2026-02-02 21:42:52  INFO            → 0 PDF(s) from site crawl
+2026-02-02 21:42:52  INFO        ✓ OSET 2022 – 4 unique PDF(s) total
+2026-02-02 21:42:52  DEBUG         downloading: http://www.oset.org/Guidelines_files/NCSRecommendationStandardsForTrainingJuly06.pdf
+2026-02-02 21:42:52  DEBUG         [PDF] extract error for http://www.oset.org/Guidelines_files/NCSRecommendationStandardsForTrainingJuly06.pdf: EOF marker not found
+2026-02-02 21:42:52  DEBUG         downloading: http://www.oset.org/Guidelines_files/OSETEvokedPotentialsRecommendationsJune06.pdf
+2026-02-02 21:42:52  DEBUG         [PDF] extract error for http://www.oset.org/Guidelines_files/OSETEvokedPotentialsRecommendationsJune06.pdf: EOF marker not found
+2026-02-02 21:42:53  DEBUG         downloading: http://www.oset.org/Home_files/OSETBrochureUpdated2015.pdf
+2026-02-02 21:42:53  DEBUG         [PDF] extract error for http://www.oset.org/Home_files/OSETBrochureUpdated2015.pdf: EOF marker not found
+2026-02-02 21:42:53  DEBUG         downloading: http://www.oset.org/img/guidelines/Guidesinfectioncontrol.pdf
+2026-02-02 21:42:54  DEBUG         [PDF] extract error for http://www.oset.org/img/guidelines/Guidesinfectioncontrol.pdf: EOF marker not found
+2026-02-02 21:42:54  INFO        → PDFs downloaded but no physician names matched
+2026-02-02 21:42:54  INFO        Looking up NPIs …
+2026-02-02 21:42:54  INFO      
+2026-02-02 21:42:54  INFO      ── OSET  ·  2023 ──────────────────────
+2026-02-02 21:42:54  INFO        [1/3] Running web searches …
+2026-02-02 21:42:54  DEBUG         query: OSET 2023 brochure
+2026-02-02 21:42:55  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2023+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-263001976538298680826752657110849256516&ex=-1 202 Ratelimit
+2026-02-02 21:42:55  DEBUG         query: OSET 2023 program PDF
+2026-02-02 21:42:56  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2023+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-156890140361230613388683909253146459812&ex=-1 202 Ratelimit
+2026-02-02 21:42:56  DEBUG         query: OSET 2023 attendee list
+2026-02-02 21:42:57  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2023+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-179861477076813682265208007500595942764&ex=-1 202 Ratelimit
+2026-02-02 21:42:57  DEBUG         query: OSET 2023 faculty speakers PDF
+2026-02-02 21:42:58  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2023+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-298801785489266363874826020974458591656&ex=-1 202 Ratelimit
+2026-02-02 21:42:58  DEBUG         query: OSET 2023 presenter list
+2026-02-02 21:42:59  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2023+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-209912551814118049126397762615326919416&ex=-1 202 Ratelimit
+2026-02-02 21:42:59  DEBUG         query: OSET 2023 conference brochure filetype:pdf
+2026-02-02 21:43:00  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2023+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-23464025373605522017638880354283664015&ex=-1 202 Ratelimit
+2026-02-02 21:43:00  DEBUG         query: orthopedic spine conference 2023 brochure PDF OSET
+2026-02-02 21:43:01  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2023+brochure+PDF+OSET&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-75697799744085327078504869628933507409&ex=-1 202 Ratelimit
+2026-02-02 21:43:01  DEBUG         query: Orthopaedic Summit East 2023 brochure
+2026-02-02 21:43:02  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2023+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-65015187470914448149536195342731044845&ex=-1 202 Ratelimit
+2026-02-02 21:43:02  DEBUG         query: Orthopaedic Summit East 2023 program PDF
+2026-02-02 21:43:03  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2023+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-130681654773571034810129817766088111895&ex=-1 202 Ratelimit
+2026-02-02 21:43:03  DEBUG         query: Orthopaedic Summit East 2023 attendee list
+2026-02-02 21:43:04  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2023+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-26322352425610057330142823498807382303&ex=-1 202 Ratelimit
+2026-02-02 21:43:04  DEBUG         query: Orthopaedic Summit East 2023 faculty speakers PDF
+2026-02-02 21:43:05  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2023+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-42332709785090491555704191530620636108&ex=-1 202 Ratelimit
+2026-02-02 21:43:05  DEBUG         query: Orthopaedic Summit East 2023 presenter list
+2026-02-02 21:43:06  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2023+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-328331097387384012911994024693073587491&ex=-1 202 Ratelimit
+2026-02-02 21:43:06  DEBUG         query: Orthopaedic Summit East 2023 conference brochure filetype:pdf
+2026-02-02 21:43:07  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2023+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-227969053568530126891525793143769272493&ex=-1 202 Ratelimit
+2026-02-02 21:43:07  DEBUG         query: orthopedic spine conference 2023 brochure PDF Orthopaedic Summit East
+2026-02-02 21:43:08  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2023+brochure+PDF+Orthopaedic+Summit+East&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-141873451731317230246446812403503698459&ex=-1 202 Ratelimit
+2026-02-02 21:43:08  DEBUG         query: OSET conference 2023 brochure
+2026-02-02 21:43:08  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2023+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-141511891575902483952986600781018568669&ex=-1 202 Ratelimit
+2026-02-02 21:43:09  DEBUG         query: OSET conference 2023 program PDF
+2026-02-02 21:43:09  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2023+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-188691729087679727713211665124930771724&ex=-1 202 Ratelimit
+2026-02-02 21:43:10  DEBUG         query: OSET conference 2023 attendee list
+2026-02-02 21:43:10  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2023+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-140895836125899419966807850068618874216&ex=-1 202 Ratelimit
+2026-02-02 21:43:11  DEBUG         query: OSET conference 2023 faculty speakers PDF
+2026-02-02 21:43:11  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2023+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-67286547415921951254215968025981519833&ex=-1 301 Ratelimit
+2026-02-02 21:43:11  DEBUG         query: OSET conference 2023 presenter list
+2026-02-02 21:43:12  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2023+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-304540900591322132463653567376767952432&ex=-1 301 Ratelimit
+2026-02-02 21:43:12  DEBUG         query: OSET conference 2023 conference brochure filetype:pdf
+2026-02-02 21:43:13  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2023+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-132812172578933700997409921924143083409&ex=-1 301 Ratelimit
+2026-02-02 21:43:13  DEBUG         query: orthopedic spine conference 2023 brochure PDF OSET conference
+2026-02-02 21:43:14  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2023+brochure+PDF+OSET+conference&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-71539543686715612225176296640750166639&ex=-1 202 Ratelimit
+2026-02-02 21:43:14  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 21:43:14  INFO            → 0 PDF(s) from web search
+2026-02-02 21:43:14  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 21:43:22  DEBUG         [Wayback] oset.org/2023 → 1 PDFs
+2026-02-02 21:43:22  INFO            → 1 PDF(s) from Wayback
+2026-02-02 21:43:22  INFO        [3/3] Crawling live conference sites …
+2026-02-02 21:43:23  INFO            → 0 PDF(s) from site crawl
+2026-02-02 21:43:23  INFO        ✓ OSET 2023 – 1 unique PDF(s) total
+2026-02-02 21:43:23  DEBUG         downloading: https://www.oset.org/img/guidelines/Guidesinfectioncontrol.pdf
+2026-02-02 21:43:24  DEBUG         [PDF] extract error for https://www.oset.org/img/guidelines/Guidesinfectioncontrol.pdf: EOF marker not found
+2026-02-02 21:43:24  INFO        → PDFs downloaded but no physician names matched
+2026-02-02 21:43:24  INFO        Looking up NPIs …
+2026-02-02 21:43:24  INFO      
+2026-02-02 21:43:24  INFO      ── OSET  ·  2024 ──────────────────────
+2026-02-02 21:43:24  INFO        [1/3] Running web searches …
+2026-02-02 21:43:24  DEBUG         query: OSET 2024 brochure
+2026-02-02 21:43:24  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2024+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-268027799991471099056812999751670409316&ex=-1 202 Ratelimit
+2026-02-02 21:43:25  DEBUG         query: OSET 2024 program PDF
+2026-02-02 21:43:26  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2024+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-267993582788928911668818620627100219035&ex=-1 202 Ratelimit
+2026-02-02 21:43:26  DEBUG         query: OSET 2024 attendee list
+2026-02-02 21:43:26  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2024+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-249112665399969071155763832288160585848&ex=-1 202 Ratelimit
+2026-02-02 21:43:27  DEBUG         query: OSET 2024 faculty speakers PDF
+2026-02-02 21:43:27  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2024+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-108004352729784668630969284847771068573&ex=-1 202 Ratelimit
+2026-02-02 21:43:28  DEBUG         query: OSET 2024 presenter list
+2026-02-02 21:43:28  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2024+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-108747107994853202744244253284214627577&ex=-1 202 Ratelimit
+2026-02-02 21:43:29  DEBUG         query: OSET 2024 conference brochure filetype:pdf
+2026-02-02 21:43:29  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2024+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-208991251063394841676508355903169859826&ex=-1 202 Ratelimit
+2026-02-02 21:43:29  DEBUG         query: orthopedic spine conference 2024 brochure PDF OSET
+2026-02-02 21:43:30  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2024+brochure+PDF+OSET&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-177443323908890022667330758430306207520&ex=-1 202 Ratelimit
+2026-02-02 21:43:30  DEBUG         query: Orthopaedic Summit East 2024 brochure
+2026-02-02 21:43:31  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2024+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-189841369119185593152054325179755745748&ex=-1 202 Ratelimit
+2026-02-02 21:43:31  DEBUG         query: Orthopaedic Summit East 2024 program PDF
+2026-02-02 21:43:32  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2024+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-298729481792500797985710159164123714790&ex=-1 202 Ratelimit
+2026-02-02 21:43:32  DEBUG         query: Orthopaedic Summit East 2024 attendee list
+2026-02-02 21:43:33  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2024+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-328685550331389832320613189564339359196&ex=-1 202 Ratelimit
+2026-02-02 21:43:33  DEBUG         query: Orthopaedic Summit East 2024 faculty speakers PDF
+2026-02-02 21:43:34  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2024+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-122332718086031004776936215665500489865&ex=-1 202 Ratelimit
+2026-02-02 21:43:34  DEBUG         query: Orthopaedic Summit East 2024 presenter list
+2026-02-02 21:43:35  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2024+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-157493940569906141193264692306136982485&ex=-1 202 Ratelimit
+2026-02-02 21:43:35  DEBUG         query: Orthopaedic Summit East 2024 conference brochure filetype:pdf
+2026-02-02 21:43:36  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2024+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-240538782014028710086608231053167575613&ex=-1 202 Ratelimit
+2026-02-02 21:43:36  DEBUG         query: orthopedic spine conference 2024 brochure PDF Orthopaedic Summit East
+2026-02-02 21:43:37  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2024+brochure+PDF+Orthopaedic+Summit+East&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-334677562827135493673161264209766084244&ex=-1 202 Ratelimit
+2026-02-02 21:43:37  DEBUG         query: OSET conference 2024 brochure
+2026-02-02 21:43:38  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2024+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-310940462240230165969531517544359730748&ex=-1 202 Ratelimit
+2026-02-02 21:43:38  DEBUG         query: OSET conference 2024 program PDF
+2026-02-02 21:43:39  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2024+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-302881786230578796736058729659668235094&ex=-1 202 Ratelimit
+2026-02-02 21:43:39  DEBUG         query: OSET conference 2024 attendee list
+2026-02-02 21:43:40  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2024+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-15358258234585609446118022997622057775&ex=-1 202 Ratelimit
+2026-02-02 21:43:40  DEBUG         query: OSET conference 2024 faculty speakers PDF
+2026-02-02 21:43:41  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2024+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-81832372758473762590162325431105693003&ex=-1 202 Ratelimit
+2026-02-02 21:43:41  DEBUG         query: OSET conference 2024 presenter list
+2026-02-02 21:43:41  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2024+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-141738779615175949361501232819843896346&ex=-1 202 Ratelimit
+2026-02-02 21:43:42  DEBUG         query: OSET conference 2024 conference brochure filetype:pdf
+2026-02-02 21:43:42  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2024+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-337406256320281194322277683612263644434&ex=-1 301 Ratelimit
+2026-02-02 21:43:43  DEBUG         query: orthopedic spine conference 2024 brochure PDF OSET conference
+2026-02-02 21:43:43  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2024+brochure+PDF+OSET+conference&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-228458284402975399330991023982018902388&ex=-1 301 Ratelimit
+2026-02-02 21:43:44  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 21:43:44  INFO            → 0 PDF(s) from web search
+2026-02-02 21:43:44  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 21:43:44  DEBUG         [Wayback] oset.org/2024 → 1 PDFs
+2026-02-02 21:43:44  INFO            → 1 PDF(s) from Wayback
+2026-02-02 21:43:44  INFO        [3/3] Crawling live conference sites …
+2026-02-02 21:43:45  INFO            → 0 PDF(s) from site crawl
+2026-02-02 21:43:45  INFO        ✓ OSET 2024 – 1 unique PDF(s) total
+2026-02-02 21:43:45  DEBUG         downloading: https://www.oset.org/img/guidelines/digitalEEG.pdf
+2026-02-02 21:43:45  DEBUG         [PDF] extract error for https://www.oset.org/img/guidelines/digitalEEG.pdf: EOF marker not found
+2026-02-02 21:43:45  INFO        → PDFs downloaded but no physician names matched
+2026-02-02 21:43:45  INFO        Looking up NPIs …
+2026-02-02 21:43:45  INFO      
+2026-02-02 21:43:45  INFO      ── OSET  ·  2025 ──────────────────────
+2026-02-02 21:43:45  INFO        [1/3] Running web searches …
+2026-02-02 21:43:45  DEBUG         query: OSET 2025 brochure
+2026-02-02 21:43:46  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2025+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-244849263461843886750145905353872067284&ex=-1 202 Ratelimit
+2026-02-02 21:43:46  DEBUG         query: OSET 2025 program PDF
+2026-02-02 21:43:47  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2025+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-175787294781211571977167972253581619064&ex=-1 202 Ratelimit
+2026-02-02 21:43:48  DEBUG         query: OSET 2025 attendee list
+2026-02-02 21:43:48  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2025+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-149309665492754552027606255233881921457&ex=-1 202 Ratelimit
+2026-02-02 21:43:48  DEBUG         query: OSET 2025 faculty speakers PDF
+2026-02-02 21:43:49  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2025+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-297117250776801420814310271973870503329&ex=-1 202 Ratelimit
+2026-02-02 21:43:49  DEBUG         query: OSET 2025 presenter list
+2026-02-02 21:43:50  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2025+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-61167534876782115250231104500851392792&ex=-1 202 Ratelimit
+2026-02-02 21:43:50  DEBUG         query: OSET 2025 conference brochure filetype:pdf
+2026-02-02 21:43:50  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2025+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-209802310158191779134499937566567899315&ex=-1 202 Ratelimit
+2026-02-02 21:43:51  DEBUG         query: orthopedic spine conference 2025 brochure PDF OSET
+2026-02-02 21:43:51  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2025+brochure+PDF+OSET&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-36862602396193048026405426689319526976&ex=-1 202 Ratelimit
+2026-02-02 21:43:52  DEBUG         query: Orthopaedic Summit East 2025 brochure
+2026-02-02 21:43:52  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2025+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-59178914627917371404914365678408888685&ex=-1 202 Ratelimit
+2026-02-02 21:43:52  DEBUG         query: Orthopaedic Summit East 2025 program PDF
+2026-02-02 21:43:53  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2025+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-246764655072488634689864118812773053692&ex=-1 202 Ratelimit
+2026-02-02 21:43:53  DEBUG         query: Orthopaedic Summit East 2025 attendee list
+2026-02-02 21:43:54  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2025+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-210215807381867261221975321947783063038&ex=-1 301 Ratelimit
+2026-02-02 21:43:54  DEBUG         query: Orthopaedic Summit East 2025 faculty speakers PDF
+2026-02-02 21:43:54  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2025+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-234265918065722911284357255514055465868&ex=-1 301 Ratelimit
+2026-02-02 21:43:55  DEBUG         query: Orthopaedic Summit East 2025 presenter list
+2026-02-02 21:43:55  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2025+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-107733607253539376579990162505168517094&ex=-1 301 Ratelimit
+2026-02-02 21:43:56  DEBUG         query: Orthopaedic Summit East 2025 conference brochure filetype:pdf
+2026-02-02 21:43:56  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2025+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-222292475302226495733926080145318188399&ex=-1 301 Ratelimit
+2026-02-02 21:43:56  DEBUG         query: orthopedic spine conference 2025 brochure PDF Orthopaedic Summit East
+2026-02-02 21:43:57  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2025+brochure+PDF+Orthopaedic+Summit+East&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-287982359082481531347997120499099259844&ex=-1 202 Ratelimit
+2026-02-02 21:43:57  DEBUG         query: OSET conference 2025 brochure
+2026-02-02 21:43:58  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2025+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-51675206246561169985476805093325941892&ex=-1 202 Ratelimit
+2026-02-02 21:43:58  DEBUG         query: OSET conference 2025 program PDF
+2026-02-02 21:43:59  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2025+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-314518433308297443631953192334792771672&ex=-1 202 Ratelimit
+2026-02-02 21:43:59  DEBUG         query: OSET conference 2025 attendee list
+2026-02-02 21:44:00  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2025+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-151653703196935105961781266872916123313&ex=-1 202 Ratelimit
+2026-02-02 21:44:00  DEBUG         query: OSET conference 2025 faculty speakers PDF
+2026-02-02 21:44:01  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2025+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-75981112375668403960374465813566644233&ex=-1 202 Ratelimit
+2026-02-02 21:44:01  DEBUG         query: OSET conference 2025 presenter list
+2026-02-02 21:44:01  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2025+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-137228039651439893989380010688231446896&ex=-1 202 Ratelimit
+2026-02-02 21:44:02  DEBUG         query: OSET conference 2025 conference brochure filetype:pdf
+2026-02-02 21:44:02  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2025+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-336532147399077754313839895672637510134&ex=-1 202 Ratelimit
+2026-02-02 21:44:03  DEBUG         query: orthopedic spine conference 2025 brochure PDF OSET conference
+2026-02-02 21:44:03  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2025+brochure+PDF+OSET+conference&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-168259390871550627006233274416907888438&ex=-1 202 Ratelimit
+2026-02-02 21:44:03  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 21:44:03  INFO            → 0 PDF(s) from web search
+2026-02-02 21:44:03  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 21:44:18  DEBUG         [Wayback] oset.org 2025 error: HTTPConnectionPool(host='web.archive.org', port=80): Read timed out. (read timeout=15)
+2026-02-02 21:44:18  DEBUG         [Wayback] oset.org/2025 → 0 PDFs
+2026-02-02 21:44:18  INFO            → 0 PDF(s) from Wayback
+2026-02-02 21:44:18  INFO        [3/3] Crawling live conference sites …
+2026-02-02 21:44:19  INFO            → 0 PDF(s) from site crawl
+2026-02-02 21:44:19  WARNING     ✗ OSET 2025 – no PDFs found across any strategy
+2026-02-02 21:44:19  INFO      
+2026-02-02 21:44:19  INFO      ── OSET  ·  2026 ──────────────────────
+2026-02-02 21:44:19  INFO        [1/3] Running web searches …
+2026-02-02 21:44:19  DEBUG         query: OSET 2026 brochure
+2026-02-02 21:44:20  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2026+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-132895350498002985906968633371480981348&ex=-1 202 Ratelimit
+2026-02-02 21:44:20  DEBUG         query: OSET 2026 program PDF
+2026-02-02 21:44:21  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2026+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-200633777370866169576080761627293792813&ex=-1 202 Ratelimit
+2026-02-02 21:44:21  DEBUG         query: OSET 2026 attendee list
+2026-02-02 21:44:22  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2026+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-80252123860005576638602988829205133552&ex=-1 202 Ratelimit
+2026-02-02 21:44:22  DEBUG         query: OSET 2026 faculty speakers PDF
+2026-02-02 21:44:23  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2026+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-21571147073595749893812947284968153565&ex=-1 202 Ratelimit
+2026-02-02 21:44:23  DEBUG         query: OSET 2026 presenter list
+2026-02-02 21:44:27  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2026+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-85612313516476511582680297518138642405&ex=-1 202 Ratelimit
+2026-02-02 21:44:27  DEBUG         query: OSET 2026 conference brochure filetype:pdf
+2026-02-02 21:44:27  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+2026+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-53846458767178268419608455217930260381&ex=-1 202 Ratelimit
+2026-02-02 21:44:28  DEBUG         query: orthopedic spine conference 2026 brochure PDF OSET
+2026-02-02 21:44:28  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2026+brochure+PDF+OSET&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-156106875137811465330526703126634138928&ex=-1 202 Ratelimit
+2026-02-02 21:44:28  DEBUG         query: Orthopaedic Summit East 2026 brochure
+2026-02-02 21:44:29  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2026+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-195427269246627242381048171664576751378&ex=-1 202 Ratelimit
+2026-02-02 21:44:29  DEBUG         query: Orthopaedic Summit East 2026 program PDF
+2026-02-02 21:44:30  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2026+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-211493128678641091576704372855140787433&ex=-1 202 Ratelimit
+2026-02-02 21:44:31  DEBUG         query: Orthopaedic Summit East 2026 attendee list
+2026-02-02 21:44:31  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2026+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-44508363826651382756310951462110597965&ex=-1 202 Ratelimit
+2026-02-02 21:44:31  DEBUG         query: Orthopaedic Summit East 2026 faculty speakers PDF
+2026-02-02 21:44:32  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2026+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-171468403969413276896490980791158304763&ex=-1 202 Ratelimit
+2026-02-02 21:44:32  DEBUG         query: Orthopaedic Summit East 2026 presenter list
+2026-02-02 21:44:33  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2026+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-109033591763564098177486629068716500590&ex=-1 202 Ratelimit
+2026-02-02 21:44:33  DEBUG         query: Orthopaedic Summit East 2026 conference brochure filetype:pdf
+2026-02-02 21:44:34  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=Orthopaedic+Summit+East+2026+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-49063106928195472737383246623210876678&ex=-1 202 Ratelimit
+2026-02-02 21:44:34  DEBUG         query: orthopedic spine conference 2026 brochure PDF Orthopaedic Summit East
+2026-02-02 21:44:35  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2026+brochure+PDF+Orthopaedic+Summit+East&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-31405495124246986966235911114866067585&ex=-1 202 Ratelimit
+2026-02-02 21:44:35  DEBUG         query: OSET conference 2026 brochure
+2026-02-02 21:44:36  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2026+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-205466862829094358157274016122478053663&ex=-1 202 Ratelimit
+2026-02-02 21:44:36  DEBUG         query: OSET conference 2026 program PDF
+2026-02-02 21:44:37  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2026+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-207353605757452442002536658177812088428&ex=-1 202 Ratelimit
+2026-02-02 21:44:37  DEBUG         query: OSET conference 2026 attendee list
+2026-02-02 21:44:37  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2026+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-302682507570020176080782153078635223596&ex=-1 202 Ratelimit
+2026-02-02 21:44:38  DEBUG         query: OSET conference 2026 faculty speakers PDF
+2026-02-02 21:44:38  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2026+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-26328700851512492928491295520026618336&ex=-1 202 Ratelimit
+2026-02-02 21:44:38  DEBUG         query: OSET conference 2026 presenter list
+2026-02-02 21:44:39  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2026+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-301437014693188884265001026958283543626&ex=-1 202 Ratelimit
+2026-02-02 21:44:39  DEBUG         query: OSET conference 2026 conference brochure filetype:pdf
+2026-02-02 21:44:40  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=OSET+conference+2026+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-98552131853495350372209732926570791879&ex=-1 301 Ratelimit
+2026-02-02 21:44:40  DEBUG         query: orthopedic spine conference 2026 brochure PDF OSET conference
+2026-02-02 21:44:41  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2026+brochure+PDF+OSET+conference&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-1592002673662650989578021548946737663&ex=-1 301 Ratelimit
+2026-02-02 21:44:41  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 21:44:41  INFO            → 0 PDF(s) from web search
+2026-02-02 21:44:41  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 21:44:44  DEBUG         [Wayback] oset.org/2026 → 0 PDFs
+2026-02-02 21:44:44  INFO            → 0 PDF(s) from Wayback
+2026-02-02 21:44:44  INFO        [3/3] Crawling live conference sites …
+2026-02-02 21:44:45  INFO            → 0 PDF(s) from site crawl
+2026-02-02 21:44:45  WARNING     ✗ OSET 2026 – no PDFs found across any strategy
+2026-02-02 21:44:45  INFO      
+2026-02-02 21:44:45  INFO      ── AAOS  ·  2018 ──────────────────────
+2026-02-02 21:44:45  INFO        [1/3] Running web searches …
+2026-02-02 21:44:45  DEBUG         query: AAOS 2018 brochure
+2026-02-02 21:44:46  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=AAOS+2018+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-279594424521335057343063869262694199814&ex=-1 202 Ratelimit
+2026-02-02 21:44:46  DEBUG         query: AAOS 2018 program PDF
+2026-02-02 21:44:46  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=AAOS+2018+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-169498304205710406140731047653631036796&ex=-1 202 Ratelimit
+2026-02-02 21:44:47  DEBUG         query: AAOS 2018 attendee list
+2026-02-02 21:44:47  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=AAOS+2018+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-206643649976236414336713460819960391278&ex=-1 202 Ratelimit
+2026-02-02 21:44:48  DEBUG         query: AAOS 2018 faculty speakers PDF
+2026-02-02 21:44:48  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=AAOS+2018+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-145566834500420839948081774920186821917&ex=-1 202 Ratelimit
+2026-02-02 21:44:48  DEBUG         query: AAOS 2018 presenter list
+2026-02-02 21:44:49  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=AAOS+2018+presenter+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-133118724460912779131738295886147902886&ex=-1 202 Ratelimit
+2026-02-02 21:44:49  DEBUG         query: AAOS 2018 conference brochure filetype:pdf
+2026-02-02 21:44:50  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=AAOS+2018+conference+brochure+filetype%3Apdf&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-160570013507882916652627809912108392282&ex=-1 202 Ratelimit
+2026-02-02 21:44:50  DEBUG         query: orthopedic spine conference 2018 brochure PDF AAOS
+2026-02-02 21:44:51  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=orthopedic+spine+conference+2018+brochure+PDF+AAOS&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-210397901236337106879693721553390534273&ex=-1 202 Ratelimit
+2026-02-02 21:44:51  DEBUG         query: American Academy of Orthopaedic Surgeons 2018 brochure
+2026-02-02 21:44:52  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=American+Academy+of+Orthopaedic+Surgeons+2018+brochure&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-295727530829369643118162777357253803373&ex=-1 202 Ratelimit
+2026-02-02 21:44:52  DEBUG         query: American Academy of Orthopaedic Surgeons 2018 program PDF
+2026-02-02 21:44:53  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=American+Academy+of+Orthopaedic+Surgeons+2018+program+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-128078715278513167682513989236198767744&ex=-1 202 Ratelimit
+2026-02-02 21:44:54  DEBUG         query: American Academy of Orthopaedic Surgeons 2018 attendee list
+2026-02-02 21:44:54  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=American+Academy+of+Orthopaedic+Surgeons+2018+attendee+list&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-91363295641801579171114598984698124795&ex=-1 301 Ratelimit
+2026-02-02 21:44:55  DEBUG         query: American Academy of Orthopaedic Surgeons 2018 faculty speakers PDF
+2026-02-02 21:44:55  DEBUG         [DDG] error: https://links.duckduckgo.com/d.js?q=American+Academy+of+Orthopaedic+Surgeons+2018+faculty+speakers+PDF&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-38965190560005397710045137809773943413&ex=-1 301 Ratelimit
+2026-02-02 21:44:55  DEBUG         query: American Academy of Orthopaedic Surgeons 2018 presenter list

@@ -1,0 +1,120 @@
+[
+  {
+    "name": "OSET",
+    "aliases": [
+      "OSET",
+      "Ortho Summit",
+      "Orthopaedic Summit Evolving Techniques",
+      "Orthopaedic Summit"
+    ],
+    "domains": [
+      "orthosummit.com",
+      "oset.org"
+    ],
+    "site_urls": [
+      "https://orthosummit.com/"
+    ],
+    "dead_site_urls": [
+
+    ],
+    "notes": "Rebranded from 'Orthopaedic Summit East'. oset.org is dead; kept in domains for Wayback CDX historical queries only.",
+    "auto_log": [
+      "[2026-02-02 23:14] OSET: https://orthosummit.com/\n          \u2192 moved to dead_site_urls (HTTP 202)"
+    ]
+  },
+  {
+    "name": "AAOS",
+    "aliases": [
+      "AAOS",
+      "American Academy of Orthopaedic Surgeons",
+      "AAOS Annual Meeting"
+    ],
+    "domains": [
+      "aaos.org"
+    ],
+    "site_urls": [
+      "https://www.aaos.org/annual/"
+    ],
+    "dead_site_urls": [],
+    "notes": "site_urls path was /education/meetings/ until ~2024, changed to /annual/.",
+    "auto_log": []
+  },
+  {
+    "name": "NASS",
+    "aliases": [
+      "NASS",
+      "North American Spine Society",
+      "NASS Annual Meeting"
+    ],
+    "domains": [
+      "spine.org",
+      "nass.org"
+    ],
+    "site_urls": [
+      "https://www.spine.org/"
+    ],
+    "dead_site_urls": [
+
+    ],
+    "notes": "",
+    "auto_log": [
+      "[2026-02-02 23:14] NASS: https://www.spine.org/meetings/\n          \u2192 moved to dead_site_urls (HTTP 404)"
+    ]
+  },
+  {
+    "name": "ISASS",
+    "aliases": [
+      "ISASS",
+      "International Society for the Advancement of Spine Surgery",
+      "ISASS Annual Conference"
+    ],
+    "domains": [
+      "isass.org"
+    ],
+    "site_urls": [
+      "https://isass.org/"
+    ],
+    "dead_site_urls": [
+
+    ],
+    "notes": "No www prefix \u2013 site does not use it.",
+    "auto_log": [
+      "[2026-02-02 23:14] ISASS: https://isass.org/\n          \u2192 moved to dead_site_urls (SSL error)"
+    ]
+  },
+  {
+    "name": "SRS",
+    "aliases": [
+      "SRS",
+      "Scoliosis Research Society",
+      "SRS Annual Meeting"
+    ],
+    "domains": [
+      "srs.org"
+    ],
+    "site_urls": [
+      "https://www.srs.org/Meetings-Conferences/Annual-Meeting"
+    ],
+    "dead_site_urls": [],
+    "notes": "",
+    "auto_log": []
+  },
+  {
+    "name": "AOSSM",
+    "aliases": [
+      "AOSSM",
+      "American Orthopaedic Society for Sports Medicine",
+      "AOSSM Annual Meeting"
+    ],
+    "domains": [
+      "sportsmed.org",
+      "aossm.org"
+    ],
+    "site_urls": [
+      "https://www.sportsmed.org/"
+    ],
+    "dead_site_urls": [],
+    "notes": "Live site is sportsmed.org, NOT aossm.org. aossm.org kept in domains for Wayback CDX historical queries only.",
+    "auto_log": []
+  }
+]

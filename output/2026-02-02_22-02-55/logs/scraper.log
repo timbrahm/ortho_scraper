@@ -1,0 +1,848 @@
+2026-02-02 22:02:55  INFO      ======================================================================
+2026-02-02 22:02:55  INFO      ORTHOPEDIC CONFERENCE SCRAPER  –  starting
+2026-02-02 22:02:55  INFO      Conferences : ['OSET', 'AAOS', 'NASS', 'ISASS', 'SRS', 'AOSSM']
+2026-02-02 22:02:55  INFO      Year range  : 2018 – 2026
+2026-02-02 22:02:55  INFO      Output dir  : output/2026-02-02_22-02-55
+2026-02-02 22:02:55  INFO      Log file    : output/2026-02-02_22-02-55/logs/scraper.log
+2026-02-02 22:02:55  INFO      ======================================================================
+2026-02-02 22:02:55  INFO      
+2026-02-02 22:02:55  INFO      ── OSET  ·  2018 ──────────────────────
+2026-02-02 22:02:55  INFO        [1/3] Running web searches …
+2026-02-02 22:02:55  DEBUG         query: OSET 2018 brochure
+2026-02-02 22:02:55  DEBUG         [DDG] session created (will be reused for entire run)
+2026-02-02 22:02:55  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:02:58  DEBUG         [DDG] rate-limited – will retry (2/3) after 3s
+2026-02-02 22:02:58  DEBUG         [DDG] sleeping 3.0s before query (attempt 2)
+2026-02-02 22:03:01  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:01  DEBUG         query: OSET 2018 program PDF
+2026-02-02 22:03:01  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:03  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:03  DEBUG         query: OSET 2018 attendee list
+2026-02-02 22:03:03  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:05  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:06  DEBUG         query: OSET 2018 faculty speakers PDF
+2026-02-02 22:03:06  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:08  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:08  DEBUG         query: OSET 2018 presenter list
+2026-02-02 22:03:08  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:10  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:10  DEBUG         query: OSET 2018 conference brochure filetype:pdf
+2026-02-02 22:03:10  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:12  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:12  DEBUG         query: orthopedic spine conference 2018 brochure PDF OSET
+2026-02-02 22:03:12  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:14  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:15  DEBUG         query: Ortho Summit 2018 brochure
+2026-02-02 22:03:15  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:17  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:17  DEBUG         query: Ortho Summit 2018 program PDF
+2026-02-02 22:03:17  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:19  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:19  DEBUG         query: Ortho Summit 2018 attendee list
+2026-02-02 22:03:19  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:21  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:22  DEBUG         query: Ortho Summit 2018 faculty speakers PDF
+2026-02-02 22:03:22  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:24  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:24  DEBUG         query: Ortho Summit 2018 presenter list
+2026-02-02 22:03:24  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:26  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:26  DEBUG         query: Ortho Summit 2018 conference brochure filetype:pdf
+2026-02-02 22:03:26  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:28  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:29  DEBUG         query: orthopedic spine conference 2018 brochure PDF Ortho Summit
+2026-02-02 22:03:29  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:31  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:31  DEBUG         query: Orthopaedic Summit Evolving Techniques 2018 brochure
+2026-02-02 22:03:31  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:33  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:33  DEBUG         query: Orthopaedic Summit Evolving Techniques 2018 program PDF
+2026-02-02 22:03:33  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:35  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:36  DEBUG         query: Orthopaedic Summit Evolving Techniques 2018 attendee list
+2026-02-02 22:03:36  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:38  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:38  DEBUG         query: Orthopaedic Summit Evolving Techniques 2018 faculty speakers PDF
+2026-02-02 22:03:38  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:40  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:40  DEBUG         query: Orthopaedic Summit Evolving Techniques 2018 presenter list
+2026-02-02 22:03:40  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:42  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:42  DEBUG         query: Orthopaedic Summit Evolving Techniques 2018 conference brochure filetype:pdf
+2026-02-02 22:03:42  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:44  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:45  DEBUG         query: orthopedic spine conference 2018 brochure PDF Orthopaedic Summit Evolving Techniques
+2026-02-02 22:03:45  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:47  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:47  DEBUG         query: Orthopaedic Summit 2018 brochure
+2026-02-02 22:03:47  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:49  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:49  DEBUG         query: Orthopaedic Summit 2018 program PDF
+2026-02-02 22:03:49  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:51  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:52  DEBUG         query: Orthopaedic Summit 2018 attendee list
+2026-02-02 22:03:52  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:54  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:54  DEBUG         query: Orthopaedic Summit 2018 faculty speakers PDF
+2026-02-02 22:03:54  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:56  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:56  DEBUG         query: Orthopaedic Summit 2018 presenter list
+2026-02-02 22:03:56  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:03:58  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:03:59  DEBUG         query: Orthopaedic Summit 2018 conference brochure filetype:pdf
+2026-02-02 22:03:59  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:01  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:01  DEBUG         query: orthopedic spine conference 2018 brochure PDF Orthopaedic Summit
+2026-02-02 22:04:01  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:03  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:03  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 22:04:03  INFO            → 0 PDF(s) from web search
+2026-02-02 22:04:03  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 22:04:18  DEBUG         [Wayback] orthosummit.com 2018 error: HTTPConnectionPool(host='web.archive.org', port=80): Read timed out. (read timeout=15)
+2026-02-02 22:04:18  DEBUG         [Wayback] orthosummit.com/2018 → 0 PDFs
+2026-02-02 22:04:33  DEBUG         [Wayback] oset.org 2018 error: HTTPConnectionPool(host='web.archive.org', port=80): Read timed out. (read timeout=15)
+2026-02-02 22:04:33  DEBUG         [Wayback] oset.org/2018 → 0 PDFs
+2026-02-02 22:04:33  INFO            → 0 PDF(s) from Wayback
+2026-02-02 22:04:33  INFO        [3/3] Crawling live conference sites …
+2026-02-02 22:04:35  INFO            → 0 PDF(s) from site crawl
+2026-02-02 22:04:35  WARNING     ✗ OSET 2018 – no PDFs found across any strategy
+2026-02-02 22:04:35  INFO      
+2026-02-02 22:04:35  INFO      ── OSET  ·  2019 ──────────────────────
+2026-02-02 22:04:35  INFO        [1/3] Running web searches …
+2026-02-02 22:04:35  DEBUG         query: OSET 2019 brochure
+2026-02-02 22:04:35  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:37  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:37  DEBUG         query: OSET 2019 program PDF
+2026-02-02 22:04:37  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:39  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:40  DEBUG         query: OSET 2019 attendee list
+2026-02-02 22:04:40  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:42  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:42  DEBUG         query: OSET 2019 faculty speakers PDF
+2026-02-02 22:04:42  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:44  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:44  DEBUG         query: OSET 2019 presenter list
+2026-02-02 22:04:44  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:46  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:47  DEBUG         query: OSET 2019 conference brochure filetype:pdf
+2026-02-02 22:04:47  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:49  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:49  DEBUG         query: orthopedic spine conference 2019 brochure PDF OSET
+2026-02-02 22:04:49  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:51  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:51  DEBUG         query: Ortho Summit 2019 brochure
+2026-02-02 22:04:51  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:53  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:54  DEBUG         query: Ortho Summit 2019 program PDF
+2026-02-02 22:04:54  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:56  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:56  DEBUG         query: Ortho Summit 2019 attendee list
+2026-02-02 22:04:56  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:04:58  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:04:58  DEBUG         query: Ortho Summit 2019 faculty speakers PDF
+2026-02-02 22:04:58  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:00  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:01  DEBUG         query: Ortho Summit 2019 presenter list
+2026-02-02 22:05:01  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:03  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:03  DEBUG         query: Ortho Summit 2019 conference brochure filetype:pdf
+2026-02-02 22:05:03  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:05  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:05  DEBUG         query: orthopedic spine conference 2019 brochure PDF Ortho Summit
+2026-02-02 22:05:05  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:07  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:07  DEBUG         query: Orthopaedic Summit Evolving Techniques 2019 brochure
+2026-02-02 22:05:07  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:09  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:10  DEBUG         query: Orthopaedic Summit Evolving Techniques 2019 program PDF
+2026-02-02 22:05:10  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:12  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:12  DEBUG         query: Orthopaedic Summit Evolving Techniques 2019 attendee list
+2026-02-02 22:05:12  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:14  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:14  DEBUG         query: Orthopaedic Summit Evolving Techniques 2019 faculty speakers PDF
+2026-02-02 22:05:14  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:16  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:17  DEBUG         query: Orthopaedic Summit Evolving Techniques 2019 presenter list
+2026-02-02 22:05:17  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:19  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:19  DEBUG         query: Orthopaedic Summit Evolving Techniques 2019 conference brochure filetype:pdf
+2026-02-02 22:05:19  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:21  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:21  DEBUG         query: orthopedic spine conference 2019 brochure PDF Orthopaedic Summit Evolving Techniques
+2026-02-02 22:05:21  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:23  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:24  DEBUG         query: Orthopaedic Summit 2019 brochure
+2026-02-02 22:05:24  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:26  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:26  DEBUG         query: Orthopaedic Summit 2019 program PDF
+2026-02-02 22:05:26  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:28  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:28  DEBUG         query: Orthopaedic Summit 2019 attendee list
+2026-02-02 22:05:28  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:30  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:31  DEBUG         query: Orthopaedic Summit 2019 faculty speakers PDF
+2026-02-02 22:05:31  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:33  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:33  DEBUG         query: Orthopaedic Summit 2019 presenter list
+2026-02-02 22:05:33  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:35  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:35  DEBUG         query: Orthopaedic Summit 2019 conference brochure filetype:pdf
+2026-02-02 22:05:35  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:37  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:37  DEBUG         query: orthopedic spine conference 2019 brochure PDF Orthopaedic Summit
+2026-02-02 22:05:37  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:05:39  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:05:40  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 22:05:40  INFO            → 0 PDF(s) from web search
+2026-02-02 22:05:40  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 22:05:55  DEBUG         [Wayback] orthosummit.com 2019 error: HTTPConnectionPool(host='web.archive.org', port=80): Read timed out. (read timeout=15)
+2026-02-02 22:05:55  DEBUG         [Wayback] orthosummit.com/2019 → 0 PDFs
+2026-02-02 22:06:10  DEBUG         [Wayback] oset.org 2019 error: HTTPConnectionPool(host='web.archive.org', port=80): Read timed out. (read timeout=15)
+2026-02-02 22:06:10  DEBUG         [Wayback] oset.org/2019 → 0 PDFs
+2026-02-02 22:06:10  INFO            → 0 PDF(s) from Wayback
+2026-02-02 22:06:10  INFO        [3/3] Crawling live conference sites …
+2026-02-02 22:06:11  INFO            → 0 PDF(s) from site crawl
+2026-02-02 22:06:11  WARNING     ✗ OSET 2019 – no PDFs found across any strategy
+2026-02-02 22:06:11  INFO      
+2026-02-02 22:06:11  INFO      ── OSET  ·  2020 ──────────────────────
+2026-02-02 22:06:11  INFO        [1/3] Running web searches …
+2026-02-02 22:06:11  DEBUG         query: OSET 2020 brochure
+2026-02-02 22:06:11  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:13  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:13  DEBUG         query: OSET 2020 program PDF
+2026-02-02 22:06:13  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:15  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:16  DEBUG         query: OSET 2020 attendee list
+2026-02-02 22:06:16  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:18  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:18  DEBUG         query: OSET 2020 faculty speakers PDF
+2026-02-02 22:06:18  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:20  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:20  DEBUG         query: OSET 2020 presenter list
+2026-02-02 22:06:20  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:22  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:23  DEBUG         query: OSET 2020 conference brochure filetype:pdf
+2026-02-02 22:06:23  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:25  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:25  DEBUG         query: orthopedic spine conference 2020 brochure PDF OSET
+2026-02-02 22:06:25  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:27  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:27  DEBUG         query: Ortho Summit 2020 brochure
+2026-02-02 22:06:27  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:29  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:29  DEBUG         query: Ortho Summit 2020 program PDF
+2026-02-02 22:06:29  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:31  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:32  DEBUG         query: Ortho Summit 2020 attendee list
+2026-02-02 22:06:32  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:34  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:34  DEBUG         query: Ortho Summit 2020 faculty speakers PDF
+2026-02-02 22:06:34  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:36  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:36  DEBUG         query: Ortho Summit 2020 presenter list
+2026-02-02 22:06:36  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:38  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:39  DEBUG         query: Ortho Summit 2020 conference brochure filetype:pdf
+2026-02-02 22:06:39  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:41  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:41  DEBUG         query: orthopedic spine conference 2020 brochure PDF Ortho Summit
+2026-02-02 22:06:41  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:43  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:43  DEBUG         query: Orthopaedic Summit Evolving Techniques 2020 brochure
+2026-02-02 22:06:43  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:45  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:46  DEBUG         query: Orthopaedic Summit Evolving Techniques 2020 program PDF
+2026-02-02 22:06:46  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:48  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:48  DEBUG         query: Orthopaedic Summit Evolving Techniques 2020 attendee list
+2026-02-02 22:06:48  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:50  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:50  DEBUG         query: Orthopaedic Summit Evolving Techniques 2020 faculty speakers PDF
+2026-02-02 22:06:50  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:52  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:53  DEBUG         query: Orthopaedic Summit Evolving Techniques 2020 presenter list
+2026-02-02 22:06:53  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:55  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:55  DEBUG         query: Orthopaedic Summit Evolving Techniques 2020 conference brochure filetype:pdf
+2026-02-02 22:06:55  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:57  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:57  DEBUG         query: orthopedic spine conference 2020 brochure PDF Orthopaedic Summit Evolving Techniques
+2026-02-02 22:06:57  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:06:59  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:06:59  DEBUG         query: Orthopaedic Summit 2020 brochure
+2026-02-02 22:06:59  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:01  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:02  DEBUG         query: Orthopaedic Summit 2020 program PDF
+2026-02-02 22:07:02  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:04  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:04  DEBUG         query: Orthopaedic Summit 2020 attendee list
+2026-02-02 22:07:04  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:06  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:06  DEBUG         query: Orthopaedic Summit 2020 faculty speakers PDF
+2026-02-02 22:07:06  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:08  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:09  DEBUG         query: Orthopaedic Summit 2020 presenter list
+2026-02-02 22:07:09  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:11  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:11  DEBUG         query: Orthopaedic Summit 2020 conference brochure filetype:pdf
+2026-02-02 22:07:11  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:13  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:13  DEBUG         query: orthopedic spine conference 2020 brochure PDF Orthopaedic Summit
+2026-02-02 22:07:13  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:15  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:16  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 22:07:16  INFO            → 0 PDF(s) from web search
+2026-02-02 22:07:16  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 22:07:31  DEBUG         [Wayback] orthosummit.com 2020 error: HTTPConnectionPool(host='web.archive.org', port=80): Read timed out. (read timeout=15)
+2026-02-02 22:07:31  DEBUG         [Wayback] orthosummit.com/2020 → 0 PDFs
+2026-02-02 22:07:45  DEBUG         [Wayback] oset.org/2020 → 0 PDFs
+2026-02-02 22:07:45  INFO            → 0 PDF(s) from Wayback
+2026-02-02 22:07:45  INFO        [3/3] Crawling live conference sites …
+2026-02-02 22:07:46  INFO            → 0 PDF(s) from site crawl
+2026-02-02 22:07:46  WARNING     ✗ OSET 2020 – no PDFs found across any strategy
+2026-02-02 22:07:46  INFO      
+2026-02-02 22:07:46  INFO      ── OSET  ·  2021 ──────────────────────
+2026-02-02 22:07:46  INFO        [1/3] Running web searches …
+2026-02-02 22:07:46  DEBUG         query: OSET 2021 brochure
+2026-02-02 22:07:46  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:48  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:48  DEBUG         query: OSET 2021 program PDF
+2026-02-02 22:07:48  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:50  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:50  DEBUG         query: OSET 2021 attendee list
+2026-02-02 22:07:50  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:52  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:53  DEBUG         query: OSET 2021 faculty speakers PDF
+2026-02-02 22:07:53  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:55  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:55  DEBUG         query: OSET 2021 presenter list
+2026-02-02 22:07:55  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:57  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:07:57  DEBUG         query: OSET 2021 conference brochure filetype:pdf
+2026-02-02 22:07:57  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:07:59  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:00  DEBUG         query: orthopedic spine conference 2021 brochure PDF OSET
+2026-02-02 22:08:00  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:02  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:02  DEBUG         query: Ortho Summit 2021 brochure
+2026-02-02 22:08:02  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:04  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:04  DEBUG         query: Ortho Summit 2021 program PDF
+2026-02-02 22:08:04  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:06  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:07  DEBUG         query: Ortho Summit 2021 attendee list
+2026-02-02 22:08:07  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:09  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:09  DEBUG         query: Ortho Summit 2021 faculty speakers PDF
+2026-02-02 22:08:09  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:11  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:11  DEBUG         query: Ortho Summit 2021 presenter list
+2026-02-02 22:08:11  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:13  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:14  DEBUG         query: Ortho Summit 2021 conference brochure filetype:pdf
+2026-02-02 22:08:14  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:16  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:16  DEBUG         query: orthopedic spine conference 2021 brochure PDF Ortho Summit
+2026-02-02 22:08:16  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:18  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:18  DEBUG         query: Orthopaedic Summit Evolving Techniques 2021 brochure
+2026-02-02 22:08:18  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:20  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:20  DEBUG         query: Orthopaedic Summit Evolving Techniques 2021 program PDF
+2026-02-02 22:08:20  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:22  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:23  DEBUG         query: Orthopaedic Summit Evolving Techniques 2021 attendee list
+2026-02-02 22:08:23  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:25  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:25  DEBUG         query: Orthopaedic Summit Evolving Techniques 2021 faculty speakers PDF
+2026-02-02 22:08:25  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:27  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:27  DEBUG         query: Orthopaedic Summit Evolving Techniques 2021 presenter list
+2026-02-02 22:08:27  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:29  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:30  DEBUG         query: Orthopaedic Summit Evolving Techniques 2021 conference brochure filetype:pdf
+2026-02-02 22:08:30  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:32  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:32  DEBUG         query: orthopedic spine conference 2021 brochure PDF Orthopaedic Summit Evolving Techniques
+2026-02-02 22:08:32  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:34  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:34  DEBUG         query: Orthopaedic Summit 2021 brochure
+2026-02-02 22:08:34  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:36  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:37  DEBUG         query: Orthopaedic Summit 2021 program PDF
+2026-02-02 22:08:37  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:39  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:39  DEBUG         query: Orthopaedic Summit 2021 attendee list
+2026-02-02 22:08:39  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:41  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:41  DEBUG         query: Orthopaedic Summit 2021 faculty speakers PDF
+2026-02-02 22:08:41  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:43  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:44  DEBUG         query: Orthopaedic Summit 2021 presenter list
+2026-02-02 22:08:44  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:46  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:46  DEBUG         query: Orthopaedic Summit 2021 conference brochure filetype:pdf
+2026-02-02 22:08:46  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:48  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:48  DEBUG         query: orthopedic spine conference 2021 brochure PDF Orthopaedic Summit
+2026-02-02 22:08:48  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:08:50  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:08:50  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 22:08:50  INFO            → 0 PDF(s) from web search
+2026-02-02 22:08:50  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 22:08:54  DEBUG         [Wayback] orthosummit.com/2021 → 16 PDFs
+2026-02-02 22:09:09  DEBUG         [Wayback] oset.org 2021 error: HTTPConnectionPool(host='web.archive.org', port=80): Read timed out. (read timeout=15)
+2026-02-02 22:09:09  DEBUG         [Wayback] oset.org/2021 → 0 PDFs
+2026-02-02 22:09:09  INFO            → 16 PDF(s) from Wayback
+2026-02-02 22:09:09  INFO        [3/3] Crawling live conference sites …
+2026-02-02 22:09:10  INFO            → 0 PDF(s) from site crawl
+2026-02-02 22:09:10  INFO        ✓ OSET 2021 – 16 unique PDF(s) total
+2026-02-02 22:09:10  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2021/09/HS-Terms-and-Conditions.pdf
+2026-02-02 22:09:10  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2021/08/MeetAtGlance-2021-Delegate.pdf
+2026-02-02 22:09:11  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2021/05/MeetAtGlance-2021-Delegate_1.pdf
+2026-02-02 22:09:11  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2018/12/Absorbable-vs-Metal-Screws_Ortho-Summit_2018.pdf
+2026-02-02 22:09:11  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2018/08/CURRICULUM-VITAE-Chad-Cook-8-1-18.pdf
+2026-02-02 22:09:12  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2021/11/MeetAtGlance-2021-Delegate-2.pdf
+2026-02-02 22:09:12  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2021/11/361015-OSET_Program-v2.pdf
+2026-02-02 22:09:12  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2020/12/OSET-Final-Program-2020-Digital-LoRes-1.pdf
+2026-02-02 22:09:13  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/presentation/Bellagio/12072017/1343_Kaplan_M.pdf
+2026-02-02 22:09:13  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/presentation/Cezanne/12082017/1344_Marriott_T.pdf
+2026-02-02 22:09:14  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2021/11/MeetAtGlance-2021-Delegate-3.pdf
+2026-02-02 22:09:14  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2021/09/MGM-Covid-Testing-Options.pdf
+2026-02-02 22:09:14  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2021/11/OSET-Final-Program-2021-final.pdf
+2026-02-02 22:09:15  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2020/12/DigiMeetingGlance-20.pdf
+2026-02-02 22:09:15  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2021/10/MeetAtGlance-2021-Delegate.pdf
+2026-02-02 22:09:15  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2021/11/361016-Guide-1.pdf
+2026-02-02 22:09:16  INFO        → PDFs downloaded but no physician names matched
+2026-02-02 22:09:16  INFO        Looking up NPIs …
+2026-02-02 22:09:16  INFO      
+2026-02-02 22:09:16  INFO      ── OSET  ·  2022 ──────────────────────
+2026-02-02 22:09:16  INFO        [1/3] Running web searches …
+2026-02-02 22:09:16  DEBUG         query: OSET 2022 brochure
+2026-02-02 22:09:16  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:18  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:18  DEBUG         query: OSET 2022 program PDF
+2026-02-02 22:09:18  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:20  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:20  DEBUG         query: OSET 2022 attendee list
+2026-02-02 22:09:20  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:22  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:23  DEBUG         query: OSET 2022 faculty speakers PDF
+2026-02-02 22:09:23  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:25  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:25  DEBUG         query: OSET 2022 presenter list
+2026-02-02 22:09:25  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:27  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:27  DEBUG         query: OSET 2022 conference brochure filetype:pdf
+2026-02-02 22:09:27  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:29  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:30  DEBUG         query: orthopedic spine conference 2022 brochure PDF OSET
+2026-02-02 22:09:30  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:32  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:32  DEBUG         query: Ortho Summit 2022 brochure
+2026-02-02 22:09:32  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:34  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:34  DEBUG         query: Ortho Summit 2022 program PDF
+2026-02-02 22:09:34  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:36  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:37  DEBUG         query: Ortho Summit 2022 attendee list
+2026-02-02 22:09:37  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:39  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:39  DEBUG         query: Ortho Summit 2022 faculty speakers PDF
+2026-02-02 22:09:39  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:41  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:41  DEBUG         query: Ortho Summit 2022 presenter list
+2026-02-02 22:09:41  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:43  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:43  DEBUG         query: Ortho Summit 2022 conference brochure filetype:pdf
+2026-02-02 22:09:43  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:45  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:46  DEBUG         query: orthopedic spine conference 2022 brochure PDF Ortho Summit
+2026-02-02 22:09:46  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:48  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:48  DEBUG         query: Orthopaedic Summit Evolving Techniques 2022 brochure
+2026-02-02 22:09:48  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:50  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:50  DEBUG         query: Orthopaedic Summit Evolving Techniques 2022 program PDF
+2026-02-02 22:09:50  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:52  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:53  DEBUG         query: Orthopaedic Summit Evolving Techniques 2022 attendee list
+2026-02-02 22:09:53  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:55  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:55  DEBUG         query: Orthopaedic Summit Evolving Techniques 2022 faculty speakers PDF
+2026-02-02 22:09:55  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:57  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:09:57  DEBUG         query: Orthopaedic Summit Evolving Techniques 2022 presenter list
+2026-02-02 22:09:57  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:09:59  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:00  DEBUG         query: Orthopaedic Summit Evolving Techniques 2022 conference brochure filetype:pdf
+2026-02-02 22:10:00  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:02  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:02  DEBUG         query: orthopedic spine conference 2022 brochure PDF Orthopaedic Summit Evolving Techniques
+2026-02-02 22:10:02  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:04  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:04  DEBUG         query: Orthopaedic Summit 2022 brochure
+2026-02-02 22:10:04  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:06  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:07  DEBUG         query: Orthopaedic Summit 2022 program PDF
+2026-02-02 22:10:07  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:09  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:09  DEBUG         query: Orthopaedic Summit 2022 attendee list
+2026-02-02 22:10:09  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:11  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:11  DEBUG         query: Orthopaedic Summit 2022 faculty speakers PDF
+2026-02-02 22:10:11  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:13  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:13  DEBUG         query: Orthopaedic Summit 2022 presenter list
+2026-02-02 22:10:13  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:15  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:16  DEBUG         query: Orthopaedic Summit 2022 conference brochure filetype:pdf
+2026-02-02 22:10:16  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:18  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:18  DEBUG         query: orthopedic spine conference 2022 brochure PDF Orthopaedic Summit
+2026-02-02 22:10:18  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:20  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:20  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 22:10:20  INFO            → 0 PDF(s) from web search
+2026-02-02 22:10:20  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 22:10:35  DEBUG         [Wayback] orthosummit.com 2022 error: HTTPConnectionPool(host='web.archive.org', port=80): Read timed out. (read timeout=15)
+2026-02-02 22:10:35  DEBUG         [Wayback] orthosummit.com/2022 → 0 PDFs
+2026-02-02 22:10:46  DEBUG         [Wayback] oset.org/2022 → 4 PDFs
+2026-02-02 22:10:46  INFO            → 4 PDF(s) from Wayback
+2026-02-02 22:10:46  INFO        [3/3] Crawling live conference sites …
+2026-02-02 22:10:47  INFO            → 0 PDF(s) from site crawl
+2026-02-02 22:10:47  INFO        ✓ OSET 2022 – 4 unique PDF(s) total
+2026-02-02 22:10:47  DEBUG         downloading: http://www.oset.org/Guidelines_files/NCSRecommendationStandardsForTrainingJuly06.pdf
+2026-02-02 22:10:47  DEBUG         [PDF] extract error for http://www.oset.org/Guidelines_files/NCSRecommendationStandardsForTrainingJuly06.pdf: EOF marker not found
+2026-02-02 22:10:48  DEBUG         downloading: http://www.oset.org/Guidelines_files/OSETEvokedPotentialsRecommendationsJune06.pdf
+2026-02-02 22:10:48  DEBUG         [PDF] extract error for http://www.oset.org/Guidelines_files/OSETEvokedPotentialsRecommendationsJune06.pdf: EOF marker not found
+2026-02-02 22:10:48  DEBUG         downloading: http://www.oset.org/Home_files/OSETBrochureUpdated2015.pdf
+2026-02-02 22:10:48  DEBUG         [PDF] extract error for http://www.oset.org/Home_files/OSETBrochureUpdated2015.pdf: EOF marker not found
+2026-02-02 22:10:48  DEBUG         downloading: http://www.oset.org/img/guidelines/Guidesinfectioncontrol.pdf
+2026-02-02 22:10:48  DEBUG         [PDF] extract error for http://www.oset.org/img/guidelines/Guidesinfectioncontrol.pdf: EOF marker not found
+2026-02-02 22:10:49  INFO        → PDFs downloaded but no physician names matched
+2026-02-02 22:10:49  INFO        Looking up NPIs …
+2026-02-02 22:10:49  INFO      
+2026-02-02 22:10:49  INFO      ── OSET  ·  2023 ──────────────────────
+2026-02-02 22:10:49  INFO        [1/3] Running web searches …
+2026-02-02 22:10:49  DEBUG         query: OSET 2023 brochure
+2026-02-02 22:10:49  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:51  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:51  DEBUG         query: OSET 2023 program PDF
+2026-02-02 22:10:51  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:53  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:53  DEBUG         query: OSET 2023 attendee list
+2026-02-02 22:10:53  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:55  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:56  DEBUG         query: OSET 2023 faculty speakers PDF
+2026-02-02 22:10:56  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:10:58  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:10:58  DEBUG         query: OSET 2023 presenter list
+2026-02-02 22:10:58  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:00  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:00  DEBUG         query: OSET 2023 conference brochure filetype:pdf
+2026-02-02 22:11:00  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:02  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:02  DEBUG         query: orthopedic spine conference 2023 brochure PDF OSET
+2026-02-02 22:11:02  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:04  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:05  DEBUG         query: Ortho Summit 2023 brochure
+2026-02-02 22:11:05  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:07  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:07  DEBUG         query: Ortho Summit 2023 program PDF
+2026-02-02 22:11:07  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:09  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:09  DEBUG         query: Ortho Summit 2023 attendee list
+2026-02-02 22:11:09  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:11  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:12  DEBUG         query: Ortho Summit 2023 faculty speakers PDF
+2026-02-02 22:11:12  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:14  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:14  DEBUG         query: Ortho Summit 2023 presenter list
+2026-02-02 22:11:14  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:16  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:16  DEBUG         query: Ortho Summit 2023 conference brochure filetype:pdf
+2026-02-02 22:11:16  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:18  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:19  DEBUG         query: orthopedic spine conference 2023 brochure PDF Ortho Summit
+2026-02-02 22:11:19  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:21  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:21  DEBUG         query: Orthopaedic Summit Evolving Techniques 2023 brochure
+2026-02-02 22:11:21  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:23  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:23  DEBUG         query: Orthopaedic Summit Evolving Techniques 2023 program PDF
+2026-02-02 22:11:23  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:25  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:26  DEBUG         query: Orthopaedic Summit Evolving Techniques 2023 attendee list
+2026-02-02 22:11:26  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:28  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:28  DEBUG         query: Orthopaedic Summit Evolving Techniques 2023 faculty speakers PDF
+2026-02-02 22:11:28  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:30  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:30  DEBUG         query: Orthopaedic Summit Evolving Techniques 2023 presenter list
+2026-02-02 22:11:30  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:32  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:32  DEBUG         query: Orthopaedic Summit Evolving Techniques 2023 conference brochure filetype:pdf
+2026-02-02 22:11:32  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:34  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:35  DEBUG         query: orthopedic spine conference 2023 brochure PDF Orthopaedic Summit Evolving Techniques
+2026-02-02 22:11:35  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:37  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:37  DEBUG         query: Orthopaedic Summit 2023 brochure
+2026-02-02 22:11:37  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:39  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:39  DEBUG         query: Orthopaedic Summit 2023 program PDF
+2026-02-02 22:11:39  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:41  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:42  DEBUG         query: Orthopaedic Summit 2023 attendee list
+2026-02-02 22:11:42  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:44  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:44  DEBUG         query: Orthopaedic Summit 2023 faculty speakers PDF
+2026-02-02 22:11:44  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:46  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:46  DEBUG         query: Orthopaedic Summit 2023 presenter list
+2026-02-02 22:11:46  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:48  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:49  DEBUG         query: Orthopaedic Summit 2023 conference brochure filetype:pdf
+2026-02-02 22:11:49  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:51  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:51  DEBUG         query: orthopedic spine conference 2023 brochure PDF Orthopaedic Summit
+2026-02-02 22:11:51  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:11:53  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:11:53  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 22:11:53  INFO            → 0 PDF(s) from web search
+2026-02-02 22:11:53  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 22:11:58  DEBUG         [Wayback] orthosummit.com/2023 → 9 PDFs
+2026-02-02 22:12:13  DEBUG         [Wayback] oset.org 2023 error: HTTPConnectionPool(host='web.archive.org', port=80): Read timed out. (read timeout=15)
+2026-02-02 22:12:13  DEBUG         [Wayback] oset.org/2023 → 0 PDFs
+2026-02-02 22:12:13  INFO            → 9 PDF(s) from Wayback
+2026-02-02 22:12:13  INFO        [3/3] Crawling live conference sites …
+2026-02-02 22:12:14  INFO            → 0 PDF(s) from site crawl
+2026-02-02 22:12:14  INFO        ✓ OSET 2023 – 9 unique PDF(s) total
+2026-02-02 22:12:14  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/presentation/Renoir-1/12092017/0825_West_E.pdf
+2026-02-02 22:12:15  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2020/12/OSET-Cooking-Demo.pdf
+2026-02-02 22:12:15  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/09/OSET-FinalProgram23-v4.pdf
+2026-02-02 22:12:15  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/03/MeetAtGlance-2023-v2.pdf
+2026-02-02 22:12:16  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2017/07/OSET-Final-Program-2018-LR.pdf%0A
+2026-02-02 22:12:16  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2022/09/MeetAtGlance-2022-Delegate.pdf
+2026-02-02 22:12:16  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2017/07/OSET-Final-Program-2018-LR.pdf
+2026-02-02 22:12:17  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/02/OSET-ExhibitProspectus23-8.5x11-2-005.pdf
+2026-02-02 22:12:17  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/05/MeetAtGlance-2023-v2-004.pdf
+2026-02-02 22:12:17  INFO        → PDFs downloaded but no physician names matched
+2026-02-02 22:12:17  INFO        Looking up NPIs …
+2026-02-02 22:12:17  INFO      
+2026-02-02 22:12:17  INFO      ── OSET  ·  2024 ──────────────────────
+2026-02-02 22:12:17  INFO        [1/3] Running web searches …
+2026-02-02 22:12:17  DEBUG         query: OSET 2024 brochure
+2026-02-02 22:12:17  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:19  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:20  DEBUG         query: OSET 2024 program PDF
+2026-02-02 22:12:20  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:22  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:22  DEBUG         query: OSET 2024 attendee list
+2026-02-02 22:12:22  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:24  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:24  DEBUG         query: OSET 2024 faculty speakers PDF
+2026-02-02 22:12:24  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:26  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:27  DEBUG         query: OSET 2024 presenter list
+2026-02-02 22:12:27  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:29  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:29  DEBUG         query: OSET 2024 conference brochure filetype:pdf
+2026-02-02 22:12:29  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:31  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:31  DEBUG         query: orthopedic spine conference 2024 brochure PDF OSET
+2026-02-02 22:12:31  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:33  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:34  DEBUG         query: Ortho Summit 2024 brochure
+2026-02-02 22:12:34  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:36  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:36  DEBUG         query: Ortho Summit 2024 program PDF
+2026-02-02 22:12:36  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:38  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:38  DEBUG         query: Ortho Summit 2024 attendee list
+2026-02-02 22:12:38  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:40  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:40  DEBUG         query: Ortho Summit 2024 faculty speakers PDF
+2026-02-02 22:12:40  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:42  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:43  DEBUG         query: Ortho Summit 2024 presenter list
+2026-02-02 22:12:43  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:45  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:45  DEBUG         query: Ortho Summit 2024 conference brochure filetype:pdf
+2026-02-02 22:12:45  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:47  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:47  DEBUG         query: orthopedic spine conference 2024 brochure PDF Ortho Summit
+2026-02-02 22:12:47  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:49  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:50  DEBUG         query: Orthopaedic Summit Evolving Techniques 2024 brochure
+2026-02-02 22:12:50  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:52  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:52  DEBUG         query: Orthopaedic Summit Evolving Techniques 2024 program PDF
+2026-02-02 22:12:52  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:54  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:54  DEBUG         query: Orthopaedic Summit Evolving Techniques 2024 attendee list
+2026-02-02 22:12:54  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:56  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:57  DEBUG         query: Orthopaedic Summit Evolving Techniques 2024 faculty speakers PDF
+2026-02-02 22:12:57  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:12:59  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:12:59  DEBUG         query: Orthopaedic Summit Evolving Techniques 2024 presenter list
+2026-02-02 22:12:59  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:01  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:01  DEBUG         query: Orthopaedic Summit Evolving Techniques 2024 conference brochure filetype:pdf
+2026-02-02 22:13:01  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:03  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:04  DEBUG         query: orthopedic spine conference 2024 brochure PDF Orthopaedic Summit Evolving Techniques
+2026-02-02 22:13:04  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:06  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:06  DEBUG         query: Orthopaedic Summit 2024 brochure
+2026-02-02 22:13:06  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:08  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:08  DEBUG         query: Orthopaedic Summit 2024 program PDF
+2026-02-02 22:13:08  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:10  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:10  DEBUG         query: Orthopaedic Summit 2024 attendee list
+2026-02-02 22:13:10  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:12  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:13  DEBUG         query: Orthopaedic Summit 2024 faculty speakers PDF
+2026-02-02 22:13:13  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:15  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:15  DEBUG         query: Orthopaedic Summit 2024 presenter list
+2026-02-02 22:13:15  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:17  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:17  DEBUG         query: Orthopaedic Summit 2024 conference brochure filetype:pdf
+2026-02-02 22:13:17  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:19  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:20  DEBUG         query: orthopedic spine conference 2024 brochure PDF Orthopaedic Summit
+2026-02-02 22:13:20  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:22  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:22  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 22:13:22  INFO            → 0 PDF(s) from web search
+2026-02-02 22:13:22  INFO        [2/3] Querying Wayback Machine …
+2026-02-02 22:13:24  DEBUG         [Wayback] orthosummit.com/2024 → 26 PDFs
+2026-02-02 22:13:39  DEBUG         [Wayback] oset.org 2024 error: HTTPConnectionPool(host='web.archive.org', port=80): Read timed out. (read timeout=15)
+2026-02-02 22:13:39  DEBUG         [Wayback] oset.org/2024 → 0 PDFs
+2026-02-02 22:13:39  INFO            → 26 PDF(s) from Wayback
+2026-02-02 22:13:39  INFO        [3/3] Crawling live conference sites …
+2026-02-02 22:13:40  INFO            → 0 PDF(s) from site crawl
+2026-02-02 22:13:40  INFO        ✓ OSET 2024 – 26 unique PDF(s) total
+2026-02-02 22:13:40  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2020/12/OSET-Cooking-Demo.pdf
+2026-02-02 22:13:40  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/09/EBG-OSET-Collab-8.5x11-8.24.23-002.pdf
+2026-02-02 22:13:40  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2022/08/MeetAtGlance-2022-Delegate.pdf
+2026-02-02 22:13:41  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2019/04/THLEE-CV-2018.pdf
+2026-02-02 22:13:41  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2018/11/MM-Reinold-Curriculum-Vitae-0813-Full.pdf
+2026-02-02 22:13:41  DEBUG         downloading: http://www.orthosummit.com/assets/OrthoSummit/ortho_summit_2014_program.pdf
+2026-02-02 22:13:42  DEBUG         downloading: https://orthosummit.com/index.php?gf-download=2024%2F03%2FExample-Abstract3.pdf&form-id=28&field-id=27&hash=b57c5e8f98674667c7fecc3a1d5c315d88b489b4e8ca8d026b1eb4ef3606b41a&gv-iframe=true
+2026-02-02 22:13:42  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/06/OSET-Exhibit-Hall_6.6.23.pdf
+2026-02-02 22:13:43  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2024/07/OSET-2024_July-25.pdf
+2026-02-02 22:13:43  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2018/09/Curriculum-Vitae-2018-MLV.pdf
+2026-02-02 22:13:44  DEBUG         downloading: https://orthosummit.com/index.php?gf-download=2024%2F03%2FExample-Abstract.pdf&form-id=28&field-id=27&hash=cc794ca72049a5a2cbdc5f143ba0975e27bf17eea0169197219f5fe0a9b3e505&gv-iframe=true
+2026-02-02 22:13:44  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/02/OSET-Exhibit-Prospectus_February-9-20231.pdf
+2026-02-02 22:13:44  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2021/11/361015-OSET_Program-v2.pdf
+2026-02-02 22:13:45  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/presentation/Bellagio/12072017/1343_Kaplan_M.pdf
+2026-02-02 22:13:45  DEBUG         downloading: https://orthosummit.com/index.php?gf-download=2024%2F03%2FExample-Abstract1.pdf&form-id=28&field-id=27&hash=ccdb54b719aa480ddc092d86064fc770b7d701b3c135b06f8d4e81e6c1ad90ca&gv-iframe=true
+2026-02-02 22:13:45  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2024/07/Orthopaedic-Summit-2024-Exhibitor-Kit_1.pdf
+2026-02-02 22:13:46  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/09/MeetAtGlance-2023-Pocket.pdf
+2026-02-02 22:13:46  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2022/09/MeetAtGlance-2022-Delegate.pdf
+2026-02-02 22:13:46  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2024/09/OSET-2024_Sept-7.pdf
+2026-02-02 22:13:47  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/09/DineArounds-8.5x11.pdf
+2026-02-02 22:13:47  DEBUG         downloading: https://orthosummit.com/index.php?gf-download=2024%2F03%2FExample-Abstract5.pdf&form-id=28&field-id=27&hash=a16e40784850cf4b3050a898e81afb70c0dbd34752f1d14a871a346a5b4b08eb&gv-iframe=true
+2026-02-02 22:13:47  DEBUG         downloading: https://orthosummit.com/index.php?gf-download=2024%2F03%2FExample-Abstract2.pdf&form-id=28&field-id=27&hash=10400107ec2670c222dab858d0df1fa63f3b85e96a9f542d05afdc4077af9643&gv-iframe=true
+2026-02-02 22:13:48  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2022/09/OSET-FinalProgram22-FINAL.pdf
+2026-02-02 22:13:48  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/08/OSET-Exhibit-Hall_8.29.2023-HG-FINAL.pdf
+2026-02-02 22:13:48  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/02/OSET-ExhibitProspectus23-8.5x11-2.pdf
+2026-02-02 22:13:49  DEBUG         downloading: https://orthosummit.com/wp-content/uploads/2023/06/Hotel-Branding_OSET-2023-Industry-Partners.pdf
+2026-02-02 22:13:49  INFO        → PDFs downloaded but no physician names matched
+2026-02-02 22:13:49  INFO        Looking up NPIs …
+2026-02-02 22:13:49  INFO      
+2026-02-02 22:13:49  INFO      ── OSET  ·  2025 ──────────────────────
+2026-02-02 22:13:49  INFO        [1/3] Running web searches …
+2026-02-02 22:13:49  DEBUG         query: OSET 2025 brochure
+2026-02-02 22:13:49  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:51  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:51  DEBUG         query: OSET 2025 program PDF
+2026-02-02 22:13:51  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:53  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:54  DEBUG         query: OSET 2025 attendee list
+2026-02-02 22:13:54  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:56  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:56  DEBUG         query: OSET 2025 faculty speakers PDF
+2026-02-02 22:13:56  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:13:58  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:13:58  DEBUG         query: OSET 2025 presenter list
+2026-02-02 22:13:58  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:00  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:01  DEBUG         query: OSET 2025 conference brochure filetype:pdf
+2026-02-02 22:14:01  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:03  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:03  DEBUG         query: orthopedic spine conference 2025 brochure PDF OSET
+2026-02-02 22:14:03  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:05  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:05  DEBUG         query: Ortho Summit 2025 brochure
+2026-02-02 22:14:05  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:07  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:08  DEBUG         query: Ortho Summit 2025 program PDF
+2026-02-02 22:14:08  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:10  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:10  DEBUG         query: Ortho Summit 2025 attendee list
+2026-02-02 22:14:10  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:12  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:12  DEBUG         query: Ortho Summit 2025 faculty speakers PDF
+2026-02-02 22:14:12  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:14  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:15  DEBUG         query: Ortho Summit 2025 presenter list
+2026-02-02 22:14:15  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:17  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:17  DEBUG         query: Ortho Summit 2025 conference brochure filetype:pdf
+2026-02-02 22:14:17  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:19  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:19  DEBUG         query: orthopedic spine conference 2025 brochure PDF Ortho Summit
+2026-02-02 22:14:19  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:21  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:21  DEBUG         query: Orthopaedic Summit Evolving Techniques 2025 brochure
+2026-02-02 22:14:21  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:23  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:24  DEBUG         query: Orthopaedic Summit Evolving Techniques 2025 program PDF
+2026-02-02 22:14:24  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:26  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:26  DEBUG         query: Orthopaedic Summit Evolving Techniques 2025 attendee list
+2026-02-02 22:14:26  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:28  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:28  DEBUG         query: Orthopaedic Summit Evolving Techniques 2025 faculty speakers PDF
+2026-02-02 22:14:28  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:30  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:31  DEBUG         query: Orthopaedic Summit Evolving Techniques 2025 presenter list
+2026-02-02 22:14:31  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:33  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:33  DEBUG         query: Orthopaedic Summit Evolving Techniques 2025 conference brochure filetype:pdf
+2026-02-02 22:14:33  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:35  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:35  DEBUG         query: orthopedic spine conference 2025 brochure PDF Orthopaedic Summit Evolving Techniques
+2026-02-02 22:14:35  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:37  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:38  DEBUG         query: Orthopaedic Summit 2025 brochure
+2026-02-02 22:14:38  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:40  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:40  DEBUG         query: Orthopaedic Summit 2025 program PDF
+2026-02-02 22:14:40  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:42  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:42  DEBUG         query: Orthopaedic Summit 2025 attendee list
+2026-02-02 22:14:42  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:44  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:45  DEBUG         query: Orthopaedic Summit 2025 faculty speakers PDF
+2026-02-02 22:14:45  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:47  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:47  DEBUG         query: Orthopaedic Summit 2025 presenter list
+2026-02-02 22:14:47  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:49  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:49  DEBUG         query: Orthopaedic Summit 2025 conference brochure filetype:pdf
+2026-02-02 22:14:49  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:51  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:51  DEBUG         query: orthopedic spine conference 2025 brochure PDF Orthopaedic Summit
+2026-02-02 22:14:51  DEBUG         [DDG] sleeping 2.0s before query (attempt 1)
+2026-02-02 22:14:53  DEBUG         [DDG] non-retryable error: Exception occurred in previous call.
+2026-02-02 22:14:54  DEBUG         resolving 0 search results for PDF links …
+2026-02-02 22:14:54  INFO            → 0 PDF(s) from web search
+2026-02-02 22:14:54  INFO        [2/3] Querying Wayback Machine …

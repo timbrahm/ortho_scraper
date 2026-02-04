@@ -1,0 +1,1241 @@
+[
+  {
+    "name": "Bruce Reider",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1598820326",
+      "name": "BRUCE REIDER",
+      "credential": "",
+      "taxonomies": [
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "5841 S MARYLAND AVE",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "CHICAGO",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "606371443",
+          "state": "IL",
+          "telephone_number": "888-824-0200"
+        },
+        {
+          "address_1": "150 HARVESTER DR",
+          "address_2": "SUITE 300",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "BURR RIDGE",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "605275919",
+          "state": "IL"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:33.576080"
+  },
+  {
+    "name": "Reider",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:34.080822"
+  },
+  {
+    "name": "Dean Taylor",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1104841717",
+      "name": "DEAN TAYLOR",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "4101 N ROXBORO ST",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "DURHAM",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "277042121",
+          "state": "NC",
+          "telephone_number": "919-684-8111"
+        },
+        {
+          "address_1": "4101 N ROXBORO ST",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "DURHAM",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "277042121",
+          "state": "NC",
+          "telephone_number": "919-684-8111"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:34.649892"
+  },
+  {
+    "name": "Annunziato",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:35.155034"
+  },
+  {
+    "name": "Christopher Kaeding",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1912965054",
+      "name": "CHRISTOPHER KAEDING",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery, Sports Medicine"
+      ],
+      "addresses": [
+        {
+          "address_1": "2835 FRED TAYLOR DR STE 2000",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "COLUMBUS",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "614-293-4399",
+          "postal_code": "432021552",
+          "state": "OH",
+          "telephone_number": "614-293-3600"
+        },
+        {
+          "address_1": "700 ACKERMAN RD STE 2120",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "COLUMBUS",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "614-293-2910",
+          "postal_code": "432021559",
+          "state": "OH",
+          "telephone_number": "614-293-3600"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:35.718119"
+  },
+  {
+    "name": "Michael Axe",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1578534558",
+      "name": "MICHAEL AXE",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery, Sports Medicine"
+      ],
+      "addresses": [
+        {
+          "address_1": "4745 OGLETOWN STANTON RD",
+          "address_2": "STE 225",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "NEWARK",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "302-731-7049",
+          "postal_code": "197132067",
+          "state": "DE",
+          "telephone_number": "302-731-2888"
+        },
+        {
+          "address_1": "211 EXECUTIVE DR STE 11",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "NEWARK",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "302-731-7049",
+          "postal_code": "197023358",
+          "state": "DE",
+          "telephone_number": "302-731-2888"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:36.294873"
+  },
+  {
+    "name": "Benjamin Ma",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:36.854217"
+  },
+  {
+    "name": "Christian Latterman",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:37.424118"
+  },
+  {
+    "name": "Luke Troyer",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1720820798",
+      "name": "LUKE TROYER",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "1 HOSPITAL DR",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "COLUMBIA",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "652121000",
+          "state": "MO",
+          "telephone_number": "573-884-7796"
+        },
+        {
+          "address_1": "1 HOSPITAL DR",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "COLUMBIA",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "652121000",
+          "state": "MO",
+          "telephone_number": "573-884-7796"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:37.982770"
+  },
+  {
+    "name": "Yining Lu",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1346867843",
+      "name": "YINING LU",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery, Sports Medicine",
+        "Orthopaedic Surgery, Sports Medicine",
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "1611 W HARRISON ST STE 400",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "CHICAGO",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "708-409-5179",
+          "postal_code": "606124861",
+          "state": "IL",
+          "telephone_number": "877-632-6637"
+        },
+        {
+          "address_1": "PO BOX 735263",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "CHICAGO",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "708-409-5179",
+          "postal_code": "606735263",
+          "state": "IL",
+          "telephone_number": "877-632-6637"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:38.546208"
+  },
+  {
+    "name": "Ivan Wong",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:39.114766"
+  },
+  {
+    "name": "Alvin Su",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1205218211",
+      "name": "ALVIN SU",
+      "credential": "MD, PhD",
+      "taxonomies": [
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery, Sports Medicine",
+        "Orthopaedic Surgery, Pediatric Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "1600 ROCKLAND RD",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "WILMINGTON",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "198033607",
+          "state": "DE",
+          "telephone_number": "302-651-4200"
+        },
+        {
+          "address_1": "PO BOX 191",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "ROCKLAND",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "302-651-5951",
+          "postal_code": "197320191",
+          "state": "DE",
+          "telephone_number": "302-651-4000"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:39.678632"
+  },
+  {
+    "name": "Joshua Bram",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:40.290207"
+  },
+  {
+    "name": "Daniel Kaplan",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1558636787",
+      "name": "DANIEL KAPLAN",
+      "credential": "D.O",
+      "taxonomies": [
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "9949 S OSWEGO ST STE 200",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "PARKER",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "801343753",
+          "state": "CO",
+          "telephone_number": "303-925-4750"
+        },
+        {
+          "address_1": "3421 CONCORD RD",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "YORK",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "717-812-4092",
+          "postal_code": "174029001",
+          "state": "PA",
+          "telephone_number": "717-812-4090"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:40.870963"
+  },
+  {
+    "name": "Daniel Kaplan",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1255368643",
+      "name": "DANIEL KAPLAN",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery, Sports Medicine"
+      ],
+      "addresses": [
+        {
+          "address_1": "1400 S HARBOR BLVD",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "LA HABRA",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "714-441-1998",
+          "postal_code": "906317577",
+          "state": "CA",
+          "telephone_number": "714-879-3400"
+        },
+        {
+          "address_1": "1400 S HARBOR BLVD",
+          "address_2": "SUITE A",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "LA HABRA",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "714-441-1998",
+          "postal_code": "906317577",
+          "state": "CA",
+          "telephone_number": "714-879-3400"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:40.871009"
+  },
+  {
+    "name": "Daniel Kaplan",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1992239941",
+      "name": "DANIEL KAPLAN",
+      "credential": "MD",
+      "taxonomies": [
+        "Student in an Organized Health Care Education/Training Program",
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "215 SULLIVAN ST APT 6D",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "NEW YORK",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "100121634",
+          "state": "NY",
+          "telephone_number": "516-238-9209"
+        },
+        {
+          "address_1": "550 1ST AVE",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "NEW YORK",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "100166402",
+          "state": "NY",
+          "telephone_number": "212-263-5506"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:40.871017"
+  },
+  {
+    "name": "Nicholas Lemme",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1649761008",
+      "name": "NICHOLAS LEMME",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery, Sports Medicine",
+        "Orthopaedic Surgery, Sports Medicine"
+      ],
+      "addresses": [
+        {
+          "address_1": "1611 W HARRISON ST STE 400",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "CHICAGO",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "708-409-5179",
+          "postal_code": "606124861",
+          "state": "IL",
+          "telephone_number": "877-632-6637"
+        },
+        {
+          "address_1": "1611 W HARRISON ST STE 400",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "CHICAGO",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "708-409-5179",
+          "postal_code": "606124861",
+          "state": "IL",
+          "telephone_number": "877-632-6637"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:41.441292"
+  },
+  {
+    "name": "Scott Martin",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1477669398",
+      "name": "SCOTT MARTIN",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "75 FRANCIS STREET",
+          "address_2": "BRIGHAM AND WOMENS HOSPITAL DEPT OF ORTHOPEDIC SURGERY",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "BOSTON",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "02115",
+          "state": "MA",
+          "telephone_number": "617-732-8138"
+        },
+        {
+          "address_1": "75 FRANCIS STREET",
+          "address_2": "BRIGHAM AND WOMENS HOSPITAL DEPT OF ORTHOPEDIC SURGERY",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "BOSTON",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "02115",
+          "state": "MA",
+          "telephone_number": "617-732-8138"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:42.000989"
+  },
+  {
+    "name": "Keith Kenter",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1982662474",
+      "name": "KEITH KENTER",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery, Sports Medicine",
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery, Sports Medicine"
+      ],
+      "addresses": [
+        {
+          "address_1": "1100 VIRGINIA AVE",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "COLUMBIA",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "573-882-1760",
+          "postal_code": "652120001",
+          "state": "MO",
+          "telephone_number": "573-882-2663"
+        },
+        {
+          "address_1": "PO BOX 843966",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "KANSAS CITY",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "573-884-0943",
+          "postal_code": "641843966",
+          "state": "MO",
+          "telephone_number": "573-884-3300"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:42.562003"
+  },
+  {
+    "name": "Jeff Dugas",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1912974734",
+      "name": "JEFFREY DUGAS",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery, Sports Medicine",
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "805 SAINT VINCENTS DR",
+          "address_2": "STE 100",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "BIRMINGHAM",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "205-484-2585",
+          "postal_code": "352051636",
+          "state": "AL",
+          "telephone_number": "205-939-3699"
+        },
+        {
+          "address_1": "805 SAINT VINCENTS DR",
+          "address_2": "STE 100",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "BIRMINGHAM",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "205-484-2585",
+          "postal_code": "352051636",
+          "state": "AL",
+          "telephone_number": "205-939-3699"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:43.122728"
+  },
+  {
+    "name": "Chunal Ma",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:43.686524"
+  },
+  {
+    "name": "John Paul Schroeppel",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1134319346",
+      "name": "JOHN SCHROEPPEL",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "UNIVERSITY OF KANSAS MEDICAL CTR",
+          "address_2": "3901 RAINBOW BLVD., MS 3017",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "KANSAS CITY",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "661600001",
+          "state": "KS",
+          "telephone_number": "913-588-7590"
+        },
+        {
+          "address_1": "UNIVERSITY OF KANSAS MEDICAL CTR",
+          "address_2": "3901 RAINBOW BLVD., MS 3017",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "KANSAS CITY",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "661600001",
+          "state": "KS",
+          "telephone_number": "913-588-7590"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:44.270169"
+  },
+  {
+    "name": "Ralph Frank Henn",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1144497959",
+      "name": "RALPH HENN",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery, Sports Medicine",
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery, Orthopaedic Trauma"
+      ],
+      "addresses": [
+        {
+          "address_1": "PO BOX 64881",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "BALTIMORE",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "410-448-6296",
+          "postal_code": "212644881",
+          "state": "MD",
+          "telephone_number": "410-448-7112"
+        },
+        {
+          "address_1": "2200 KERNAN DR",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "BALTIMORE",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "410-448-6296",
+          "postal_code": "212076665",
+          "state": "MD",
+          "telephone_number": "410-448-7112"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:44.834662"
+  },
+  {
+    "name": "Shane Nho",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1669649158",
+      "name": "SHANE NHO",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery, Sports Medicine"
+      ],
+      "addresses": [
+        {
+          "address_1": "1611 W HARRISON ST",
+          "address_2": "STE 400",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "CHICAGO",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "312-942-1517",
+          "postal_code": "606123841",
+          "state": "IL",
+          "telephone_number": "312-243-4244"
+        },
+        {
+          "address_1": "1 WESTBROOK CORPORATE CTR",
+          "address_2": "#240",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "WESTCHESTER",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "708-492-5673",
+          "postal_code": "601545701",
+          "state": "IL",
+          "telephone_number": "708-236-2673"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:45.393840"
+  },
+  {
+    "name": "Kip Owen",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:45.956514"
+  },
+  {
+    "name": "Jonathan David Packer",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1780818674",
+      "name": "JONATHAN PACKER",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery, Sports Medicine"
+      ],
+      "addresses": [
+        {
+          "address_1": "110 S PACA ST",
+          "address_2": "6TH FLOOR, SUITE 300",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "BALTIMORE",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "212011642",
+          "state": "MD"
+        },
+        {
+          "address_1": "110 S PACA ST",
+          "address_2": "6TH FLOOR, SUITE 300",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "BALTIMORE",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "212011642",
+          "state": "MD",
+          "telephone_number": "410-448-6400"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:46.581070"
+  },
+  {
+    "name": "Waynal Johnson",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:47.158890"
+  },
+  {
+    "name": "Anthony Luke",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:47.748802"
+  },
+  {
+    "name": "Herbert Alexander",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1316971971",
+      "name": "HERB ALEXANDER",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery, Sports Medicine",
+        "Orthopaedic Surgery, Orthopaedic Trauma"
+      ],
+      "addresses": [
+        {
+          "address_1": "PO BOX 6997",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "KETCHUM",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "208-727-0001",
+          "postal_code": "833406997",
+          "state": "ID",
+          "telephone_number": "208-727-0005"
+        },
+        {
+          "address_1": "660 2ND AVE S, UNIT A",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "KETCHUM",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "208-727-0001",
+          "postal_code": "83340",
+          "state": "ID",
+          "telephone_number": "102-087-2700"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:48.327503"
+  },
+  {
+    "name": "Robert Brophy",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1316070410",
+      "name": "ROBERT BROPHY",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery, Sports Medicine"
+      ],
+      "addresses": [
+        {
+          "address_1": "4921 PARKVIEW PL",
+          "address_2": "DEPT ORTHOPAEDIC SURGERY, STE 6A/6B/12A",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "SAINT LOUIS",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "314-878-7678",
+          "postal_code": "631101032",
+          "state": "MO",
+          "telephone_number": "314-514-3500"
+        },
+        {
+          "address_1": "PO BOX 7412011",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "CHICAGO",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "314-878-7678",
+          "postal_code": "606742011",
+          "state": "IL",
+          "telephone_number": "314-514-3500"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:48.894354"
+  },
+  {
+    "name": "Rhonda Watkins",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:49.454079"
+  },
+  {
+    "name": "Larral Bankston",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:50.015664"
+  },
+  {
+    "name": "Bryce Bederka",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1831215987",
+      "name": "BRYCE BEDERKA",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery, Sports Medicine"
+      ],
+      "addresses": [
+        {
+          "address_1": "501 N GRAHAM ST STE 200",
+          "address_2": "LEGACY BONE AND JOINT",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "PORTLAND",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "503-413-1812",
+          "postal_code": "972272000",
+          "state": "OR",
+          "telephone_number": "503-413-2492"
+        },
+        {
+          "address_1": "501 N GRAHAM ST STE 200",
+          "address_2": "LEGACY BONE AND JOINT",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "PORTLAND",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "972272000",
+          "state": "OR",
+          "telephone_number": "503-413-2492"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:50.581611"
+  },
+  {
+    "name": "Michael Joseph Sileo",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1023208543",
+      "name": "MICHAEL SILEO",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery, Sports Medicine"
+      ],
+      "addresses": [
+        {
+          "address_1": "6 TECHNOLOGY DR STE 100",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "EAST SETAUKET",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "631-751-5548",
+          "postal_code": "117334079",
+          "state": "NY",
+          "telephone_number": "631-689-6698"
+        },
+        {
+          "address_1": "6 TECHNOLOGY DR STE 100",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "EAST SETAUKET",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "631-751-5548",
+          "postal_code": "117334079",
+          "state": "NY",
+          "telephone_number": "631-689-6698"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:51.151023"
+  },
+  {
+    "name": "Maryirene Flynn",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1760445001",
+      "name": "MARYIRENE FLYNN",
+      "credential": "MD",
+      "taxonomies": [
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "1551 RICHMOND RD",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "STATEN ISLAND",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "718-351-7672",
+          "postal_code": "10304",
+          "state": "NY",
+          "telephone_number": "718-351-6500"
+        },
+        {
+          "address_1": "1551 RICHMOND RD",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "STATEN ISLAND",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "718-351-7672",
+          "postal_code": "10304",
+          "state": "NY",
+          "telephone_number": "718-351-6500"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:51.707738"
+  },
+  {
+    "name": "Paul Schroeppel",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:52.348868"
+  },
+  {
+    "name": "Douglas Ritts",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": null,
+    "extracted_date": "2026-02-02T21:24:52.938925"
+  },
+  {
+    "name": "Michael Ciccotti",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1245287556",
+      "name": "MICHAEL CICCOTTI",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery, Sports Medicine",
+        "Orthopaedic Surgery, Sports Medicine",
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "833 CHESTNUT ST STE 1220",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "PHILADELPHIA",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "267-479-1321",
+          "postal_code": "191074413",
+          "state": "PA",
+          "telephone_number": "800-321-9999"
+        },
+        {
+          "address_1": "833 CHESTNUT ST STE 520",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "PHILADELPHIA",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "267-339-3761",
+          "postal_code": "191074430",
+          "state": "PA",
+          "telephone_number": "609-677-7003"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:53.502611"
+  },
+  {
+    "name": "Michael Ciccotti",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1528487436",
+      "name": "MICHAEL CICCOTTI",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery, Sports Medicine",
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "9501 ROOSEVELT BLVD FL 4",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "PHILADELPHIA",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "191141019",
+          "state": "PA",
+          "telephone_number": "800-321-9999"
+        },
+        {
+          "address_1": "833 CHESTNUT ST STE 520",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "PHILADELPHIA",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "267-339-3761",
+          "postal_code": "191074430",
+          "state": "PA",
+          "telephone_number": "609-677-7003"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:53.502650"
+  },
+  {
+    "name": "Jack Conoley",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1780802389",
+      "name": "JACK CONOLEY",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery, Sports Medicine"
+      ],
+      "addresses": [
+        {
+          "address_1": "1195 GARNER FIELD RD",
+          "address_2": "SUITE 300",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "UVALDE",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "788014820",
+          "state": "TX",
+          "telephone_number": "830-278-3086"
+        },
+        {
+          "address_1": "1195 GARNER FIELD RD",
+          "address_2": "SUITE 300",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "UVALDE",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "788014820",
+          "state": "TX",
+          "telephone_number": "830-278-3086"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:54.081134"
+  },
+  {
+    "name": "Justin Mitchell",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1154649267",
+      "name": "JUSTIN MITCHELL",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery",
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "1836 SOUTH AVE",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "LA CROSSE",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "546015429",
+          "state": "WI",
+          "telephone_number": "608-782-7300"
+        },
+        {
+          "address_1": "3111 GUNDERSEN DR",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "ONALASKA",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "546508447",
+          "state": "WI",
+          "telephone_number": "608-775-8100"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:54.645495"
+  },
+  {
+    "name": "Justin Mitchell",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1174720668",
+      "name": "JUSTIN MITCHELL",
+      "credential": "D.O.",
+      "taxonomies": [
+        "Orthopaedic Surgery, Hand Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "12770 EDGEMERE BLVD STE F",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "EL PASO",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "915-206-5949",
+          "postal_code": "799384569",
+          "state": "TX",
+          "telephone_number": "915-249-4000"
+        },
+        {
+          "address_1": "12770 EDGEMERE BLVD. #F",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "EL PASO",
+          "country_code": "US",
+          "country_name": "United States",
+          "fax_number": "915-206-5949",
+          "postal_code": "79938",
+          "state": "TX",
+          "telephone_number": "915-249-4000"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:54.645537"
+  },
+  {
+    "name": "Jacob Giovanni Calcei",
+    "source_pdf": "https://www.sportsmed.org/uploads/main/files/general/2025-Annual-Report_Web.pdf",
+    "npi_data": {
+      "npi": "1871911479",
+      "name": "JACOB CALCEI",
+      "credential": "M.D.",
+      "taxonomies": [
+        "Orthopaedic Surgery"
+      ],
+      "addresses": [
+        {
+          "address_1": "11100 EUCLID AVE FL 6",
+          "address_purpose": "MAILING",
+          "address_type": "DOM",
+          "city": "CLEVELAND",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "441061716",
+          "state": "OH",
+          "telephone_number": "216-286-7594"
+        },
+        {
+          "address_1": "11100 EUCLID AVE FL 6",
+          "address_purpose": "LOCATION",
+          "address_type": "DOM",
+          "city": "CLEVELAND",
+          "country_code": "US",
+          "country_name": "United States",
+          "postal_code": "441061716",
+          "state": "OH",
+          "telephone_number": "216-286-7594"
+        }
+      ]
+    },
+    "extracted_date": "2026-02-02T21:24:55.206202"
+  }
+]
